@@ -1,0 +1,1 @@
+Welcome to the Olive wiki! This is primarily a resource for compiling the source code.
