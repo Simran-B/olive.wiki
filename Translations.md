@@ -1,0 +1,23 @@
+# Olive Internationalization
+
+## Creating and Submitting a Translation
+
+Follow these steps to create your own translation of Olive.
+
+1. You'll need Qt's language tools. Specifically Qt Linguist (`linguist`) and `lupdate`. These can be acquired by [installing Qt](https://qt.io/) or by [downloading Qt Linguist by itself](https://github.com/thurask/Qt-Linguist/releases) (this link is Windows only - for other platforms, check your system's package manager for Qt Linguist).
+
+2. Get a copy of the Olive Git repository. This can be by cloning/forking if you're familiar with Git, or simply downloading a ZIP and extracting if you aren't.
+
+3. In a command line, browse to the Olive source code and run `lupdate` to generate a new language file for you to edit:
+
+```
+lupdate olive.pro <ts-file>
+```
+
+`<ts-file>` is the resulting translation file that you'll be editing. It can be anything, but generally follows the pattern of `olive-LANGUAGE.ts` using [ISO 639-1 codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (e.g. `olive-de.ts` for German).
+
+4. Use Qt Linguist (`linguist`) to translate the TS file created above. After opening the TS file, Linguist will display all visible strings in Olive so you can provide a translation for each one. The default target language for a TS file is not always correct, so you may need to set it manually with Edit > Translation File Settings.
+
+5. Once you've finished translating the file, that's it! It can be folded into the Olive project. The preferred method of doing this is using a Git pull request, however filing an issue with the TS file attached is also acceptable.
+
+Thank you for your interest in Olive and helping it reach more people.
