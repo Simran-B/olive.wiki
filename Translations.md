@@ -4,7 +4,7 @@
 
 Follow these steps to create your own translation of Olive.
 
-1. You'll need Qt's language tools. Specifically Qt Linguist (`linguist`) and `lupdate`. These can be acquired by [installing Qt](https://qt.io/) or by [downloading Qt Linguist by itself](https://github.com/thurask/Qt-Linguist/releases) (this link is Windows only - for other platforms, check your system's package manager for Qt Linguist).
+1. You'll need Qt's language tools. Specifically Qt Linguist (`linguist`) and `lupdate`. These can be acquired in many ways depending on your platform (For convenience: [Windows](https://github.com/thurask/Qt-Linguist/releases), [Ubuntu/Mint](https://packages.ubuntu.com/trusty/qttools5-dev-tools), [Debian](https://packages.debian.org/stretch/qttools5-dev-tools), [Arch](https://wiki.archlinux.org/index.php/qt#Tools)).
 
 2. Get a copy of the Olive Git repository. This can be by cloning/forking if you're familiar with Git, or simply downloading a ZIP and extracting if you aren't.
 
