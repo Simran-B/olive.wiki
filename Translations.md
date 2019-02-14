@@ -11,7 +11,7 @@ Follow these steps to create your own translation of Olive.
 3. In a command line, browse to the Olive source code and run `lupdate` to generate a new language file for you to edit:
 
 ```
-lupdate olive.pro <ts-file>
+lupdate olive.pro -ts <ts-file>
 ```
 
 `<ts-file>` is the resulting translation file that you'll be editing. It can be anything, but generally follows the pattern of `olive-LANGUAGE.ts` using [ISO 639-1 codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (e.g. `olive-de.ts` for German).
