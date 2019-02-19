@@ -2,7 +2,7 @@ Alter video to look physically different.
 
 ### Bulge
 
-**Parameters**
+**Settings**
 - Amount
 - Center
 
@@ -12,7 +12,7 @@ Alter video to look physically different.
 
 Stretches certain corners of a video
 
-**Parameters**
+**Settings**
 - Top Left (x, y)
 - Top Right (x, y)
 - Bottom Left (x, y)
@@ -23,7 +23,7 @@ Stretches certain corners of a video
 
 ### Crop
 
-**Parameters**
+**Settings**
 - Left
 - Top
 - Right
@@ -48,7 +48,7 @@ Can flip the image horizontally, vertically, or both.
 
 Water ripple effect, making the video look watery.
 
-**Parameters**
+**Settings**
 - Speed
 - Intensity
 - Frequency
@@ -60,7 +60,7 @@ Water ripple effect, making the video look watery.
 
 ### Shake
 
-**Parameters**
+**Settings**
 - Speed
 - Intensity
 - Frequency
@@ -72,7 +72,7 @@ Water ripple effect, making the video look watery.
 
 ### Sphere
 
-**Parameters**
+**Settings**
 - Center (x, y)
 - Scale
 - [Enable/Disable] Tile
@@ -83,7 +83,7 @@ Water ripple effect, making the video look watery.
 
 ### Swirl
 
-**Parameters**
+**Settings**
 - Radius
 - Angle
 - Center (x, y)
@@ -94,7 +94,7 @@ Water ripple effect, making the video look watery.
 
 Gives your video input a pattern. Useful for motion-based transitions.
 
-**Parameters**
+**Settings**
 - Scale
 - Center (x, y)
 - [Enable/Disable] Mirror X
@@ -106,7 +106,7 @@ Gives your video input a pattern. Useful for motion-based transitions.
 
 Move, resize, rotate, blend, or scale your video.
 
-**Parameters**
+**Settings**
 - Position (x, y)
 - Scale (x, y)
 - [Enable/Disable] Uniform Scale
@@ -143,7 +143,7 @@ Move, resize, rotate, blend, or scale your video.
 
 ### Wave
 
-**Parameters**
+**Settings**
 - Frequency
 - Intensity
 - Evolution: Offset of the wave effect
