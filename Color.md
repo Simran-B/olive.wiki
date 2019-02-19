@@ -1,6 +1,6 @@
 ### Color Correction
 
-**Parameters**
+**Settings**
 - Temperature (value ranges from 2,000 to 40,000)
 - Tint (minimal value is -100)
 - Exposure
@@ -15,10 +15,7 @@
 
 ### Hue/Saturation/Brightness
 
-**Parameters**
-- Hue
-- Saturation
-- Brightness
+Self-explanatory. Each has its own adjustable slider.
 
 <br>
 
@@ -30,7 +27,7 @@ Adjustable with the _Amount_ parameter.
 
 ### Noise
 
-**Parameters**
-- Amount: Maximum value is 100
+**Settings**
+- Amount (maximum value is 100)
 - [Enable/Disable] Color Noise
 - [Enable/Disable] Blend
