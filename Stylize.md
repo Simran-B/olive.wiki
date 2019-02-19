@@ -9,7 +9,7 @@
 
 ### Cross Stitch
 
-A sewing filter for your video.
+A sewing filter.
 
 **Settings**
 - Size
@@ -58,4 +58,4 @@ Cartoon filter.
 
 ### Volumetric Light
 
-God-ray effect that is adjustable through the _Amount_ parameter.
+God-ray effect, adjustable with the _Amount_ parameter.
