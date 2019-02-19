@@ -1,6 +1,6 @@
 ### Chroma Key
 
-**Parameters**
+**Settings**
 - Mode
     - Composite
     - Alpha
@@ -15,7 +15,7 @@
 
 Finds and keys colors by certain properties.
 
-**Parameters**
+**Settings**
 - Find by
     - Luminance
     - Value
@@ -34,7 +34,7 @@ Finds and keys colors by certain properties.
 
 Luminance key compositing.
 
-**Parameters**
+**Settings**
 - Lower Limit
 - Upper Limit
 - [Enable/Disable] Invert
