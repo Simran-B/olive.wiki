@@ -2,7 +2,7 @@
 
 Add a solid overlay into the video strip.
 
-**Parameters**
+**Settings**
 - Type
     - Solid Color
     - [SMPTE Bars](https://en.wikipedia.org/wiki/SMPTE_color_bars)
@@ -15,17 +15,17 @@ Add a solid overlay into the video strip.
 
 ### Text
 
-**Parameters**
-- Text Parameters
+**Settings**
+- Text Settings
     - Text
     - Font
     - Color
     - Alignment
     - [Enable/Disable] Word Wrap
-- Outline Parameters (if enabled)
+- Outline Settings (if enabled)
     - Outline Color
     - Outline Width
-- Shadow Parameters (if enabled)
+- Shadow Settings (if enabled)
     - Shadow Color
     - Shadow Distance
     - Shadow Softness
@@ -35,7 +35,7 @@ Add a solid overlay into the video strip.
 
 ### Timecode
 
-**Parameters**
+**Settings**
 - Timecode
     - Media
     - Sequence
