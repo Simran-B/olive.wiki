@@ -2,7 +2,7 @@
 
 Linear blurring filter that averages surrounding pixels.
 
-**Parameters**
+**Settings**
 - Radius: How blurry the image should be
 - [Enable/Disable] Horizontal
 - [Enable/Disable] Vertical
@@ -13,7 +13,7 @@ Linear blurring filter that averages surrounding pixels.
 
 Blurs at a certain angle.
 
-**Parameters**
+**Settings**
 - Length: Blur intensiry
 - Angle
 
@@ -23,7 +23,7 @@ Blurs at a certain angle.
 
 Gaussian blurring filter, can be used as a denoiser.
 
-**Parameters**
+**Settings**
 - Sigma: Blur intensity
 - [Enable/Disable] Horizontal
 - [Enable/Disable] Vertical
@@ -34,6 +34,6 @@ Gaussian blurring filter, can be used as a denoiser.
 
 Zoom-type blur.
 
-**Parameters**
+**Settings**
 - Radius: Blur intensity
 - Center (x, y): Where the blur should "zoom" into.
