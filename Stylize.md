@@ -1,6 +1,6 @@
 ### Chromatic Aberration
 
-**Parameters**
+**Settings**
 - Red Amount
 - Green Amount
 - Blue Amount
@@ -11,7 +11,7 @@
 
 A sewing filter for your video.
 
-**Parameters**
+**Settings**
 - Size
 - [Enable/Disable] Invert
 
@@ -19,7 +19,7 @@ A sewing filter for your video.
 
 ### Pixelate
 
-**Parameters**
+**Settings**
 - Horizontal Pixels
 - Vertical Pixels
 - [Enable/Disable] Bypass
@@ -28,7 +28,7 @@ A sewing filter for your video.
 
 ### Posterize
 
-**Parameters**
+**Settings**
 - Colors: Limits amount of colors in the video
 - Gamma
 
@@ -38,7 +38,7 @@ A sewing filter for your video.
 
 Cartoon filter.
 
-**Parameters**
+**Settings**
 - Colors
 - Saturation Levels
 - Brightness Levels
@@ -49,7 +49,7 @@ Cartoon filter.
 
 ### Vignette
 
-**Parameters**
+**Settings**
 - Size
 - Softness
 - [Enable/Disable] Circular
