@@ -20,4 +20,13 @@ lupdate olive.pro -ts <ts-file>
 
 5. Once you've finished translating the file, that's it! It can be folded into the Olive project. The preferred method of doing this is using a Git pull request, however filing an issue with the TS file attached is also acceptable.
 
-Thank you for your interest in Olive and helping it reach more people.
+## Side-note
+
+You could edit the `olive.pro` file in the text editor of your choice by adding a line after the `TRANSLATIONS += \` line in the file which contains the name of your new language file and simply running `lupdate olive.pro`.
+
+### Exempli gratia (e.g.)
+
+If you wanted to add a Turkish language file to work on it, you would open `olive.pro` up, find the `TRANSLATIONS += \` line in the file, put a backslash after the last language file line (`olive_sr.ts` -> `olive_sr.ts \` as an example), type `olive_tr.ts` in the line below, save your changes, run `lupdate olive.pro` and start working when you have the time if not right away.
+
+
+**Thank you for your interest in Olive and helping it reach more people.**
