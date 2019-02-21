@@ -28,5 +28,4 @@ You could edit the `olive.pro` file in the text editor of your choice by adding 
 
 If you wanted to add a Turkish language file to work on it, you would open `olive.pro` up, find the `TRANSLATIONS += \` line in the file, put a backslash after the last language file line (`olive_sr.ts` -> `olive_sr.ts \` as an example), type `olive_tr.ts` in the line below, save your changes, run `lupdate olive.pro` and start working when you have the time if not right away.
 
-
-**Thank you for your interest in Olive and helping it reach more people.**
+*You can track the progress of the Bosnian and Serbian translations [here](https://github.com/elsandosgrande/olive/projects/1).*
