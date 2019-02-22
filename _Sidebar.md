@@ -1,7 +1,7 @@
 # [Home](Home)
 # Guides/Info
 * The Editor
-  * [Navigation](Navigation)
+  * [Menus](Menus)
   * [Proxies](Proxies)
   * [Timeline](Timeline)
   * [Windows](Windows)
