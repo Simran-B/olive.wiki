@@ -61,12 +61,9 @@ Water ripple effect, making the video look watery.
 ### Shake
 
 **Settings**
-- Speed
 - Intensity
+- Rotation
 - Frequency
-- Reverse: A checkbox to enable/disable
-- Switch: A checkbox to enable/disable
-- Center (x, y)
 
 <br>
 
