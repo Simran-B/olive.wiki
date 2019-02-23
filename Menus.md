@@ -14,7 +14,7 @@ Mutes/hides selected strip(s).
 
 **Nest**
 
-Wraps multiple selected strips into a single sequence. This function is for organization or compunding effects.
+Wraps multiple selected strips into a single sequence. This function is for organization or compounding effects.
 
 **Ripple to In Point** `Q`
 
@@ -56,7 +56,7 @@ Sets a marker in a specific time in the timeline.  To set a clip-specific marker
 
 ### View Menu
 
-The view menu allows the configuration on drawing waveforms, time, and safe-areas.
+The view menu allows the configuration on drawing wave-forms, time, and safe-areas.
 
 ### Playback Menu
 
