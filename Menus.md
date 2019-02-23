@@ -14,7 +14,7 @@ Mutes/hides selected strip(s).
 
 **Nest**
 
-Wraps multiple selected strips into a single sequence. This function's is for organization or compunding effects.
+Wraps multiple selected strips into a single sequence. This function is for organization or compunding effects.
 
 **Ripple to In Point** `Q`
 
