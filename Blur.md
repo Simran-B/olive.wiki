@@ -14,8 +14,8 @@ Linear blurring filter that averages surrounding pixels.
 
 **Settings**
 - Radius: How blurry the image should be
-- [Enable/Disable] Horizontal
-- [Enable/Disable] Vertical
+- [Toggle] Horizontal
+- [Toggle] Vertical
 
 <br>
 
@@ -39,8 +39,8 @@ Gaussian blurring filter, can be used as a denoiser.
 
 **Settings**
 - Sigma: Blur intensity
-- [Enable/Disable] Horizontal
-- [Enable/Disable] Vertical
+- [Toggle] Horizontal
+- [Toggle] Vertical
 
 <br>
 
