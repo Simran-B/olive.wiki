@@ -30,7 +30,7 @@ Same as Chroma Key, but with presets.
     - Blue
 - Lower Limit
 - Upper Limit
-- [Enable/Disable] Invert
+- [Toggle] Invert
 
 <br>
 
@@ -41,4 +41,4 @@ Luminance key compositing.
 **Settings**
 - Lower Limit
 - Upper Limit
-- [Enable/Disable] Invert
+- [Toggle] Invert
