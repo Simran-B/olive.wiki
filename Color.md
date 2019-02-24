@@ -29,5 +29,5 @@ Adjustable with the _Amount_ parameter.
 
 **Settings**
 - Amount (maximum value is 100)
-- [Enable/Disable] Color Noise
-- [Enable/Disable] Blend
+- [Toggle] Color Noise
+- [Toggle] Blend
