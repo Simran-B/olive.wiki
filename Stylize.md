@@ -27,7 +27,7 @@ A sewing filter.
 
 **Settings**
 - Size
-- [Enable/Disable] Invert
+- [Toggle] Invert
 
 <br>
 
@@ -38,7 +38,7 @@ A sewing filter.
 **Settings**
 - Horizontal Pixels
 - Vertical Pixels
-- [Enable/Disable] Bypass
+- [Toggle] Bypass
 
 <br>
 
@@ -77,7 +77,7 @@ Vignette | Circular Vignette
 **Settings**
 - Size
 - Softness
-- [Enable/Disable] Circular
+- [Toggle] Circular
 
 <br>
 
