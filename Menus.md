@@ -1,4 +1,28 @@
+### File Menu
+
+**New**
+
+Multipurpose function. Add a new project, sequence, or folder.
+
+**Open Project** `Ctrl+O`
+
+**Open Recent**
+
+Opens a recent project.
+
+**Save Project** `Ctrl+S`
+
+**Save Project As** `Ctrl+Shift+S`
+
+**Import** `Ctrl+I`
+
+**Export** `Ctrl+M`
+
+***
+
 ### Edit Menu
+
+**Undo** `Ctrl+Z`
 
 **Add Default Transition** `Ctrl+Shift+D`
 
@@ -44,6 +68,14 @@ Sets the end point in the timeline. Useful for rendering certain segments of a p
 
 Determines whether In/Out points will be used for rendering or editing or not.
 
+**Reset In Point**
+
+**Reset Out Point**
+
+**Delete In/Out Point** `G`
+
+**Delete In/Out Point** `;`
+
 **Ripple Delete In/Out Point** `'`
 
 Ripple deletes whatever content that is between the in/out points, regarless of the strips' vertical locations.
@@ -58,9 +90,80 @@ Sets a marker in a specific time in the timeline.  To set a clip-specific marker
 
 The view menu allows the configuration on drawing wave-forms, time, and safe-areas.
 
+**Zoom In** `=`
+
+**Zoom Out** `-`
+
+**Increase Track Height** `Ctrl+=`
+
+**Decrease Track Height** `Ctrl+-`
+
+**Toggle Show All**
+
+When enabled, zooms out to show the entire project. Any zoom or movement disables this option.
+
+**Rectified Wave-forms**
+
+When enabled, centers the audio wave-forms into the center.
+
+**Time Display Settings**
+
+- Frames
+- Drop Frame
+- Non-Drop Frame
+- Milliseconds
+
+**Tile/Action Safe Area**
+
+Toggle the display of a [safe area](https://en.wikipedia.org/wiki/Safe_area_(television)) on the preview window. The following are available
+
+- Off (default)
+- Default
+- 4:3
+- 16:9
+- Custom
+
+**Full Screen** `F11`
+
+**Full Screen Viewer**
+
+***
+
 ### Playback Menu
 
 Controls playback speed and enabling/disabling playback loop.
+
+**Go to Start** `Home`
+
+**Previous Frame** `Left`
+
+**Play/Pause** `Space`
+
+**Play In to Out** `Shift+Space`
+
+Only play a portion of the video selected by the In and Out function.
+
+**Next Frame** `Right`
+
+**Go to End** `End`
+
+**Go to Previous Cut** `Up`
+
+**Go to Next Cut** `Down`
+
+**Go to In-Point** `Shift+I`
+
+**Go to Out-Point** `Shift+O`
+
+**Decrease Speed** `J`
+
+**Pause** `K`
+
+**Increase Speed** `L`
+
+**Loop**
+
+***
 
 ### Window Menu
 
@@ -72,6 +175,12 @@ Display or hide the following windows:
 - Graph Editor
 - Media Viewer
 - Sequence Viewer
+
+**Maximize Panel** ``` ` ```
+
+**Reset to Default Layout**
+
+***
 
 ### Tools Menu
 
@@ -94,3 +203,21 @@ The tools menu also handles timeline tools and Olive's preference. The tools men
 - No Auto-Scroll
 - Page Auto-Scroll
 - Smooth Auto-Scroll
+
+**Preferences** `Ctrl+.`
+
+***
+
+### Help Menu
+
+**Action Search** `/`
+
+Search any action to use on your project.
+
+**Debug Log**
+
+Shows the log of Olive's and your activity.
+
+**About...**
+
+Shows Olive's website and license.
