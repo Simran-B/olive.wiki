@@ -21,7 +21,7 @@ Add a solid overlay into the video strip.
     - Font
     - Color
     - Alignment
-    - [Enable/Disable] Word Wrap
+    - [Toggle] Word Wrap
 - Outline Settings (if enabled)
     - Outline Color
     - Outline Width
