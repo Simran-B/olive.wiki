@@ -17,7 +17,7 @@ Stretches certain corners of a video
 - Top Right (x, y)
 - Bottom Left (x, y)
 - Bottom Right (x, y)
-- Perspective: A checkbox to enable/disable
+- [Toggle] Perspective
 
 <br>
 
@@ -72,9 +72,9 @@ Water ripple effect, making the video look watery.
 **Settings**
 - Center (x, y)
 - Scale
-- [Enable/Disable] Tile
-- [Enable/Disable] Hide Edges
-- [Enable/Disable] Stretch: Stretches the sphere to the given aspect-ratio
+- [Toggle] Tile
+- [Toggle] Hide Edges
+- [Toggle] Stretch: Stretches the sphere to the given aspect-ratio
 
 <br>
 
@@ -94,8 +94,8 @@ Gives your video input a pattern. Useful for motion-based transitions.
 **Settings**
 - Scale
 - Center (x, y)
-- [Enable/Disable] Mirror X
-- [Enable/Disable] Mirror Y
+- [Toggle] Mirror X
+- [Toggle] Mirror Y
 
 <br>
 
@@ -106,7 +106,7 @@ Move, resize, rotate, blend, or scale your video.
 **Settings**
 - Position (x, y)
 - Scale (x, y)
-- [Enable/Disable] Uniform Scale
+- [Toggle] Uniform Scale
 - Rotation
 - Anchor Point (x, y)
 - Opacity
@@ -144,4 +144,4 @@ Move, resize, rotate, blend, or scale your video.
 - Frequency
 - Intensity
 - Evolution: Offset of the wave effect
-- [Enable/Disable] Vertical
+- [Toggle] Vertical
