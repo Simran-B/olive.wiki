@@ -14,3 +14,5 @@
   * [Keying](Keying)
   * [Render](Render)
   * [Stylize](Stylize)
+* Advanced/Debugging
+  * [Windows - Downgrading GCC in case of compile errors](https://github.com/olive-editor/olive/wiki/%5BWindows%5D-Downgrading-GCC-in-case-of-Compiling-Error-(8.3-to-8.2))
