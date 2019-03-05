@@ -70,7 +70,7 @@ As it turns out the compiling does not include the necessary .dlls to make Olive
 Then the Olive software will run:
 ![image](https://user-images.githubusercontent.com/5027750/53783891-54e22980-3ec8-11e9-841e-7f7af4904585.png)
 
-However, if you don't want to go through the trouble of compiling, you could copy the necessary .dlls from the bin folder within the msys64 folder location (C:/msys64/mingw64/bin), to the debug or release folder where olive-editor.exe is located.
+However, if you don't want to go through the trouble of running Olive from the terminal, you could copy the necessary .dlls from the bin folder within the msys64 folder location (C:/msys64/mingw64/bin), to the debug or release folder where olive-editor.exe is located.
 
 **Alternatively you could also add `C:/msys64/mingw64/bin` to the _PATH_ Environment Varaiables as a more simpler way**.
 
