@@ -1,4 +1,4 @@
-Not all computers are created equal. Therefore, Olive allows proxy editing of clips, up to 1/6th of the video's resolution.
+Not all computers are created equal. Therefore, Olive allows proxy editing of clips, up to 1/16th of the video's resolution.
 
 ### How to add a proxy
 
