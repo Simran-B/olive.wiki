@@ -1,4 +1,6 @@
-(This is for Windows Users only for compiling Olive one Windows machines, be warned: This was done using MSYS - MinGW64 [64-Bit] Terminal for compiling, and the process for 32 bit may be different)
+**This is for Windows Users only for compiling Olive one Windows machines, be warned: This was done using MSYS - MinGW64 [64-Bit] Terminal for compiling, and the process for 32 bit may be different**
+
+---
 
 If you were attempting to compile olive you may have noticed that it ran into a compiler error:
 
@@ -18,17 +20,21 @@ mingw-w64-x86_64-gcc-libgfortran-8.2.0-3-any.pkg.tar.xz
 mingw-w64-x86_64-gcc-fortran-8.2.0-3-any.pkg.tar.xz
 mingw-w64-x86_64-gcc-ada-8.2.0-3-any.pkg.tar.xz
 mingw-w64-x86_64-gcc-8.2.0-3-any.pkg.tar.xz
-
 ```
+
+---
 
 Next, copy those files into where msys would hold the packages (This is Msys64 [64-Bit]):
 `C:\msys64\var\cache\pacman\pkg`
 
 From there, using the MSYS terminal, we can now downgrade GCC:
+
 ```
 cd /var/cache/pacman/pkg
 pacman -U mingw-w64-x86_64-gcc-objc-8.2.0-3-any.pkg.tar.xz mingw-w64-x86_64-gcc-libs-8.2.0-3-any.pkg.tar.xz mingw-w64-x86_64-gcc-libgfortran-8.2.0-3-any.pkg.tar.xz mingw-w64-x86_64-gcc-fortran-8.2.0-3-any.pkg.tar.xz mingw-w64-x86_64-gcc-ada-8.2.0-3-any.pkg.tar.xz mingw-w64-x86_64-gcc-8.2.0-3-any.pkg.tar.xz
 ```
+
+---
 
 At this point you need to use Git command to download Olive from the master branch, but instead of the default location where you would use git I had to move my folder location to where it would not be under a folder name with spaces between words due to Linux/Unix's kernal syntax (A.K.A "The Corruptinator"):
 
@@ -55,7 +61,6 @@ make
 
 ![image](https://user-images.githubusercontent.com/5027750/53781397-915c5800-3ebd-11e9-987c-c2083136e8fd.png)
 
-
 You'll find the compiled files under the `debug` folder, that is where I found the olive-editor.exe, but when I started it that is where the issue comes in. I got these SYSTEM ERRORS due to Missing Files:
 
 ![image](https://user-images.githubusercontent.com/5027750/53781223-c9af6680-3ebc-11e9-8fd9-faa7b5d6831e.png)
@@ -63,7 +68,11 @@ You'll find the compiled files under the `debug` folder, that is where I found t
 ![image](https://user-images.githubusercontent.com/5027750/53781232-d633bf00-3ebc-11e9-873c-fa57190fde94.png)
 ![image](https://user-images.githubusercontent.com/5027750/53781236-daf87300-3ebc-11e9-8ba2-05447c63f432.png)
 
-As it turns out the compiling does not include the necessary .dlls to make Olive work, so as an alternative you need to run live from the MSYS terminal instead:
+As it turns out, the compiling does not include the necessary .dlls to make Olive work.
+
+---
+
+As an alternative, you need to run live from the MSYS terminal instead:
 
 ![image](https://user-images.githubusercontent.com/5027750/53783821-12205180-3ec8-11e9-8037-3eeec70c2b49.png)
 
@@ -73,5 +82,7 @@ Then the Olive software will run:
 However, if you don't want to go through the trouble of running Olive from the terminal, you could copy the necessary .dlls from the bin folder within the msys64 folder location (C:/msys64/mingw64/bin), to the debug or release folder where olive-editor.exe is located.
 
 **Alternatively you could also add `C:/msys64/mingw64/bin` to the _PATH_ Environment Varaiables as a more simpler way**.
+
+---
 
 [That's about it, if you have any problems please ask questions on the Github Issue Tracker or the Discord server.]
