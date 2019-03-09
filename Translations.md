@@ -19,5 +19,3 @@ lupdate olive.pro -ts <ts-file>
 4. Use Qt Linguist (`linguist`) to translate the TS file created above. After opening the TS file, Linguist will display all visible strings in Olive so you can provide a translation for each one. The default target language for a TS file is not always correct, so you may need to set it manually with Edit > Translation File Settings.
 
 5. Once you've finished translating the file, that's it! It can be folded into the Olive project. The preferred method of doing this is using a Git pull request, however filing an issue with the TS file attached is also acceptable.
-
-Thank you for your interest in Olive and helping it reach more people.
