@@ -1,4 +1,5 @@
 # [Home](Home)
+# [Frequently Asked Questions](https://github.com/olive-editor/olive/wiki/Frequently-Asked-Questions)
 # Guides/Info
 * The Editor
   * [Menus](Menus)
