@@ -93,7 +93,7 @@ __Atrributes__
 | **alphapremul** | Whether or not the alpha channel is premultiplied. |
 | **startnumber** | If this is not "0", this indicates an image sequence. |
 | **proxy**       | Whether or not this footage uses a proxy clip. |
-| **proxypath**   | If `proxy` is "1" (or true), this is the path to the proxy clip, relative to the project path. |
+| **proxypath**   | If `proxy` is "1" (for true), this is the path to the proxy clip, relative to the project path. |
 
 __Contents__
 
