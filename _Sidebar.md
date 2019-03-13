@@ -2,11 +2,13 @@
 # [Frequently Asked Questions](https://github.com/olive-editor/olive/wiki/Frequently-Asked-Questions)
 # Guides/Info
 * The Editor
+  * Color Management
   * [Menus](Menus)
   * [Proxies](Proxies)
+  * Theming
   * [Timeline](Timeline)
   * [Windows](Windows)
-  * Theming
+---
 * [Audio Effects](https://github.com/olive-editor/olive/wiki/Audio-Effects)
   * [VST2 Plugins](https://github.com/olive-editor/olive/wiki/VST2-Plugins)
 * [Video Effects](https://github.com/olive-editor/olive/wiki/Video-Effects)
@@ -16,7 +18,7 @@
   * [Keying](Keying)
   * [Render](Render)
   * [Stylize](Stylize)
-  * Color Management
+---
 * Advanced/Debugging
   * Cross-Platform
     * [About The Project File](https://github.com/olive-editor/olive/wiki/About-The-Project-File)
