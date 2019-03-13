@@ -17,9 +17,9 @@
   * [Stylize](Stylize)
 * Advanced/Debugging
   * Cross-Platform
+    * [About The Project File](https://github.com/olive-editor/olive/wiki/About-The-Project-File)
     * [Creating Translations](Translations)
     * [How to get output logs](https://github.com/olive-editor/olive/wiki/How-to-get-output-logs-if-the-program-crashes-and-use-GDB-LLDB-for-more-detailed-logs)
-    * [About The Project File](https://github.com/olive-editor/olive/wiki/About-The-Project-File)
   * Windows
     * [Downgrading GCC in case of compile errors](https://github.com/olive-editor/olive/wiki/Downgrading-Windows-GCC-in-case-of-Compiling-Error-(8.3-to-8.2))
   * Mac
