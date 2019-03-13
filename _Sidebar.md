@@ -6,6 +6,7 @@
   * [Proxies](Proxies)
   * [Timeline](Timeline)
   * [Windows](Windows)
+  * Theming
 * [Audio Effects](https://github.com/olive-editor/olive/wiki/Audio-Effects)
   * [VST2 Plugins](https://github.com/olive-editor/olive/wiki/VST2-Plugins)
 * [Video Effects](https://github.com/olive-editor/olive/wiki/Video-Effects)
