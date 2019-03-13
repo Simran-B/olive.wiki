@@ -48,20 +48,87 @@ A string containing the path to the project file. This path is usually an absolu
 ### &lt;folders&gt;
 __Atrributes__
 
-(to be written)
+None
 
 __Contents__
 
-(to be written)
+This element contains the Olive folder definitions. Each folder is defined as child element `<folder>`:
+
+#### &lt;folder&gt;
+__Atrributes__
+
+| Parameter  | Description                                |
+| ---------- | ------------------------------------------ |
+| **name**   | The name of the Olive folder.              |
+| **id**     | A number by which to refer to this folder. |
+| **parent** | The `id` of the parent folder. If this folder isn't contained within another folder, this should be set to "0". |
+
+__Contents__
+
+None
 
 ### &lt;media&gt;
 __Atrributes__
 
-(to be written)
+None
 
 __Contents__
 
-(to be written)
+This contains the data for the media files used in the project file. Each media file is contained within a child element `<footage>`:
+
+#### &lt;footage&gt;
+__Atrributes__
+
+| Parameter       | Description                                 |
+| --------------- | ------------------------------------------- |
+| **id**          | A number by which to refer to this footage. |
+| **folder**      | The `id` of the parent folder. If it has no parent folder, this should be "0".|
+| **name**        | The name of the footage. |
+| **url**         | The path to the file, relative to the project path. |
+| **duration**    | The length of the footage, in microseconds. |
+| **using_inout** | Whether or not the project uses in/out points. |
+| **in**          | Where in the footage should the in point be placed. |
+| **out**         | Where in the footage should the out point be placed. |
+| **speed**       | Speed factor, where "1.0" or "1" means 100% speed. |
+| **alphapremul** | Whether or not the alpha channel is premultiplied. |
+| **startnumber** | If this is not "0", this indicates an image sequence. |
+| **proxy**       | Whether or not this footage uses a proxy clip. |
+| **proxypath**   | If `proxy` is "1" (or true), this is the path to the proxy clip, relative to the project path. |
+
+__Contents__
+
+A `<video>` and/or `<audio>` element, describing the footage's metadata.
+
+##### &lt;video&gt;
+__Atrributes__
+
+| Parameter       | Description                                 |
+| --------------- | ------------------------------------------- |
+| **id**          | A number by which to refer this video element. |
+| **width**       | The width, or X dimensions of the video element. |
+| **height**      | The height, or Y dimensions of the video element. |
+| **framerate**   | The frame rate of the video, as a float number. |
+| **infinite**    | Whether or not the video is "looped" for a certain amount of time. |
+
+__Contents__
+
+None
+
+##### &lt;audio&gt;
+__Atrributes__
+
+| Parameter       | Description                                 |
+| --------------- | ------------------------------------------- |
+| **id**          | A number by which to refer this audio element. |
+| **channels**    | How many channels the audio element has. ("1" for mono, "2" for stereo, and so on.) |
+| **layout**      | Should be "3" for stereo audio, and "4" for mono audio. |
+| **frequency**   | The audio's sampling rate. |
+
+<!-- layout might be based off this https://ffmpeg.org/doxygen/2.3/channel__layout_8h_source.html#l00049, "3" is front left+front right, "4" is center -->
+
+__Contents__
+
+None
 
 ### &lt;sequences&gt;
 __Atrributes__
