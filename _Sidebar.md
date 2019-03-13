@@ -5,7 +5,6 @@
   * Color Management
   * [Menus](Menus)
   * [Proxies](Proxies)
-  * Theming
   * [Timeline](Timeline)
   * [Windows](Windows)
 * [Audio Effects](https://github.com/olive-editor/olive/wiki/Audio-Effects)
@@ -26,3 +25,6 @@
     * [Downgrading GCC in case of compile errors](https://github.com/olive-editor/olive/wiki/Downgrading-Windows-GCC-in-case-of-Compiling-Error-(8.3-to-8.2))
   * Mac
   * Linux
+* Miscellaneous
+  * Themes
+  * Tutorials
