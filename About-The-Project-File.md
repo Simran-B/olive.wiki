@@ -4,7 +4,7 @@ Also, this page itself still has a lot of things to be written, so watch this sp
 
 # About the OVE project file
 
-This is a standard, XML v.1.0 file that represents a project file written and read by the [Olive Video Editor](https://github.com/olive-editor/).
+This is a standard, XML v.1.0 file that represents a project file that can be written and read by the [Olive Video Editor](https://github.com/olive-editor/).
 
 The project data are contained within a single `<project>` XML element which houses all the links to the media files and all the sequence data, and other project data.
 
