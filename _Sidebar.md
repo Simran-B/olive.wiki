@@ -16,6 +16,7 @@
   * [Keying](Keying)
   * [Render](Render)
   * [Stylize](Stylize)
+  * Color Management
 * Advanced/Debugging
   * Cross-Platform
     * [About The Project File](https://github.com/olive-editor/olive/wiki/About-The-Project-File)
