@@ -12,7 +12,7 @@ This file has a MIME type of `org.olivevideoeditor.Olive`.
 
 # XML Elements
 
-The values defined in the following elements may either be strings (things like names that contain letters and numbers) or numbers (integer or not) enclosed in quotation marks (").
+The values defined in the following elements may either be numbers (integer or not) or strings (things like names that contain letters and numbers) enclosed in quotation marks ("), except if it is part of an element's contents.
 
 Boolean values are represented as "0" for False and "1" for True.
 
@@ -32,7 +32,7 @@ None
 
 __Contents__
 
-The version of Olive that the file was saved with in the form of an integer. To be precise, this number is the version of the Olive file specification that the Olive editor works with.
+The version number of Olive that the file was saved with. To be precise, this number is the version of the Olive file specification that the Olive editor works with.
 
 Its value denotes the date of the specification, for example `190201` means the file is using the specification last modified on February 1st, 2019 (2019-02-01).
 
