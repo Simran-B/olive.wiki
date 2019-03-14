@@ -241,7 +241,7 @@ __Attributes__
 | **length**          | Length of the transition in frames. |
 | **name**          | The name of which transition effect to use. |
 | **enabled**          | The transition is enabled if this is set to "1". |
-| **shared**          | The `id` of the clip to share a transition with. Ideally, this would be with a clip that has an *closing* transition and the out point of that clip is the same as this clip's in point. |
+| **shared**          | The `id` of the clip to share a transition with. Ideally, this would be with a clip that has an *closing* transition and the out point of that clip is the same as this clip's in point. However, only one of the two clips can have this `shared` attribute. |
 
 __Contents__
 
@@ -255,7 +255,7 @@ __Attributes__
 | **length**          | Length of the transition in frames. |
 | **name**          | The name of the transition effect to use. |
 | **enabled**          | The transition is enabled if this is set to "1". |
-| **shared**          | The `id` of the clip to share a transition with. Ideally, this would be with a clip that has an *opening* transition and the out point of that clip is the same as this clip's in point. |
+| **shared**          | The `id` of the clip to share a transition with. Ideally, this would be with a clip that has an *opening* transition and the out point of that clip is the same as this clip's in point. However, only one of the two clips can have this `shared` attribute. |
 
 __Contents__
 
