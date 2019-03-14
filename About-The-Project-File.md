@@ -13,7 +13,7 @@ This file has a MIME type of `org.olivevideoeditor.Olive`.
 # XML Elements
 
 ## &lt;project&gt;
-__Atrributes__
+__Attributes__
 
 None
 
@@ -22,7 +22,7 @@ __Contents__
 This element contains all the project data as its child elements.
 
 ### &lt;version&gt;
-__Atrributes__
+__Attributes__
 
 None
 
@@ -37,7 +37,7 @@ If the project is opened in a newer version of Olive that has a differing number
 This value corresponds to [kSaveVersion](https://github.com/olive-editor/olive/blob/456ae63efcb28290ca7dd4dcc03f2449cf3c2620/io/config.h#L40), currently `190219`.
 
 ### &lt;url&gt;
-__Atrributes__
+__Attributes__
 
 None
 
@@ -46,7 +46,7 @@ __Contents__
 A string containing the path to the project file. This path is usually an absolute path to the project.
 
 ### &lt;folders&gt;
-__Atrributes__
+__Attributes__
 
 None
 
@@ -55,7 +55,7 @@ __Contents__
 This element contains the Olive folder definitions. Each folder is defined as child element `<folder>`:
 
 #### &lt;folder&gt;
-__Atrributes__
+__Attributes__
 
 | Parameter  | Description                                |
 | ---------- | ------------------------------------------ |
@@ -68,7 +68,7 @@ __Contents__
 None
 
 ### &lt;media&gt;
-__Atrributes__
+__Attributes__
 
 None
 
@@ -77,7 +77,7 @@ __Contents__
 This contains the data for the media files used in the project file. Each media file is contained within a child element `<footage>`:
 
 #### &lt;footage&gt;
-__Atrributes__
+__Attributes__
 
 | Parameter       | Description                                 |
 | --------------- | ------------------------------------------- |
@@ -100,7 +100,7 @@ __Contents__
 A `<video>` and/or `<audio>` element, describing the footage's metadata.
 
 ##### &lt;video&gt;
-__Atrributes__
+__Attributes__
 
 | Parameter       | Description                                 |
 | --------------- | ------------------------------------------- |
@@ -115,7 +115,7 @@ __Contents__
 None
 
 ##### &lt;audio&gt;
-__Atrributes__
+__Attributes__
 
 | Parameter       | Description                                 |
 | --------------- | ------------------------------------------- |
@@ -131,7 +131,7 @@ __Contents__
 None
 
 ### &lt;sequences&gt;
-__Atrributes__
+__Attributes__
 
 (to be written)
 
