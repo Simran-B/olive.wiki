@@ -221,7 +221,7 @@ An Olive clip can be `<linked>`, it can contain `<opening>` and `<closing>` tran
 
 #### &lt;link&gt;
 
-This element should be enclosed in a `<linked>` element.
+This element should be enclosed in a `<linked>` element. This `<link>` element, and subsequently the `<linked>` element it resides in, would be present on both linked clips.
 
 __Attributes__
 
