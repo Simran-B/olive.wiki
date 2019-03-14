@@ -103,7 +103,7 @@ __Contents__
 
 A `<video>` and/or `<audio>` element, describing the footage's metadata. It may also contain footage `<marker>` elements.
 
-##### &lt;video&gt;
+#### &lt;video&gt;
 __Attributes__
 
 | Parameter       | Description                                 |
@@ -118,7 +118,7 @@ __Contents__
 
 None
 
-##### &lt;audio&gt;
+#### &lt;audio&gt;
 __Attributes__
 
 | Parameter       | Description                                 |
@@ -130,7 +130,7 @@ __Attributes__
 
 <!-- layout might be based off this https://ffmpeg.org/doxygen/2.3/channel__layout_8h_source.html#l00049, "3" is front left+front right, "4" is center -->
 
-##### &lt;marker&gt; (footage)
+#### &lt;marker&gt; (footage)
 __Attributes__
 
 | Parameter       | Description                                 |
@@ -219,7 +219,7 @@ __Contents__
 
 An Olive clip can be `<linked>`, it can contain `<opening>` and `<closing>` transitions, it can have `<effects>` and it can also have `<marker>`s.
 
-##### &lt;link&gt;
+#### &lt;link&gt;
 
 This element should be enclosed in a `<linked>` element.
 
@@ -233,7 +233,7 @@ __Contents__
 
 None
 
-##### &lt;opening&gt;
+#### &lt;opening&gt;
 __Attributes__
 
 | Parameter       | Description                                 |
@@ -247,7 +247,7 @@ __Contents__
 
 None
 
-##### &lt;closing&gt;
+#### &lt;closing&gt;
 __Attributes__
 
 | Parameter       | Description                                 |
@@ -261,7 +261,7 @@ __Contents__
 
 None
 
-##### &lt;effect&gt;
+#### &lt;effect&gt;
 __Attributes__
 
 | Parameter       | Description                                 |
@@ -273,7 +273,7 @@ __Contents__
 
 Effect settings, encoded as `<field>` elements that are enclosed in `<row>` elements.
 
-##### &lt;field&gt;
+#### &lt;field&gt;
 __Attributes__
 
 | Parameter       | Description                                 |
@@ -285,7 +285,7 @@ __Contents__
 
 If this parameter is animated, it will contain keyframe elements, known as `<key>`.
 
-###### &lt;key&gt;
+#### &lt;key&gt;
 __Attributes__
 
 | Parameter       | Description                                 |
@@ -302,7 +302,7 @@ __Contents__
 
 None
 
-##### &lt;marker&gt; (clip)
+#### &lt;marker&gt; (clip)
 According to [this](https://github.com/olive-editor/olive/blob/d768871c2dc39c830e6d23e66dd3e94feed34d74/panels/project.cpp#L1189), this should only be necessary for null clips (solids and titles).
 
 If a marker is set on a clip pointing to a footage or sequence, Olive will set the marker on the footage or sequence itself instead of the clip.
