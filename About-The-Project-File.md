@@ -217,7 +217,7 @@ This sort of clip is used for Solid Color clips, Title clips, Bar clips, Tone cl
 
 __Contents__
 
-An Olive clip can be `<linked>`, it can contain `<opening>` and `<closing>` transitions, it can have `<effects>` and it can also have `<marker>`s.
+An Olive clip can be `<linked>`, it can contain `<opening>` and `<closing>` transitions, it can have `<effect>`s and it can also have `<marker>`s.
 
 #### &lt;link&gt;
 
