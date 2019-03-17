@@ -13,7 +13,7 @@ Original [(Source)](https://videos.pexels.com/videos/android-phone-with-green-sc
 - Lower Tolerance (0-100)
 - Upper Tolerance (0-100)
 
-<br>
+---
 
 ### Color Finder
 
@@ -32,7 +32,7 @@ Same as Chroma Key, but with presets.
 - Upper Limit
 - [Toggle] Invert
 
-<br>
+---
 
 ### Luma Key
 
