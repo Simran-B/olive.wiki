@@ -11,8 +11,7 @@
   * Theme Olive
   * Bézier Keyframe
 * Effects
-  * [Audio](https://github.com/olive-editor/olive/wiki/Audio-Effects)
-    * [VST2 Plugins](https://github.com/olive-editor/olive/wiki/VST2-Plugins)
+  * [Audio Effects Guide](https://github.com/olive-editor/olive/wiki/Audio-Effects-Guide)
   * [Video](https://github.com/olive-editor/olive/wiki/Video-Effects)
     * [Blur](Blur)
     * [Color](Color)
