@@ -5,7 +5,7 @@ Welcome to the Olive wiki!
 * [Official Olive Builds](https://github.com/olive-editor/olive/releases)
 * [Building Olive Manually](https://olivevideoeditor.org/compile.php)
 
-There are a few guides and information about Olive
+There are a few guides and information about Olive:
 * [Overview Guide](https://github.com/olive-editor/olive/wiki/Overview-Guide)
 * [About The Project File (.ove)](https://github.com/olive-editor/olive/wiki/About-The-Project-File)
 
