@@ -1,3 +1,5 @@
+## Built-In Effects and VST2
+
 Olive has a handful of basic effects to tune audio. Olive also supports the input of VST2 plugins.
 
 ### Fill Left/Right
@@ -23,3 +25,11 @@ Adjusts the quietness or loudness of audio strips.
 ### VST Plugin 2.X
 
 Hosts a custom VST effect on the selected audio strip. Olive also has interface support for VST 2.X plugins.
+
+<br>
+
+## Compatible VST 2.x Plugins
+
+Here should have a table of free (ideally open-source) VST2 plugins compatible with Olive. Can be sorted by license.
+
+[OpenAudio](https://github.com/webprofusion/OpenAudio) is a good resource for finding open-source VST2 plugins.
