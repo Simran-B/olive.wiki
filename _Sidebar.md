@@ -6,6 +6,10 @@
   * [Menus](Menus)
   * [Timeline](Timeline)
   * [Windows](Windows)
+* How-To
+  * [Use Proxies](Proxies)
+  * Theme Olive
+  * Bézier Keyframe
 * Effects
   * [Audio](https://github.com/olive-editor/olive/wiki/Audio-Effects)
     * [VST2 Plugins](https://github.com/olive-editor/olive/wiki/VST2-Plugins)
@@ -25,7 +29,3 @@
     * [Downgrading GCC in case of compile errors](https://github.com/olive-editor/olive/wiki/Downgrading-Windows-GCC-in-case-of-Compiling-Error-(8.3-to-8.2))
   * Mac
   * Linux
-* How-To
-  * [Use Proxies](Proxies)
-  * Theme Olive
-  * Bézier Keyframe
