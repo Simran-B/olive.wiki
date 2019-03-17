@@ -1,6 +1,6 @@
 Instructions on some of Olive's functionalities. This is assuming you have already have knowledge on navigation.
 
-## Creating a Proxy
+# Creating a Proxy
 Not all computers are created equal. Therefore, Olive allows proxy editing of clips, up to 1/16th of the video's resolution.
 
 > 1. Open the _Project_ window
@@ -12,7 +12,7 @@ Not all computers are created equal. Therefore, Olive allows proxy editing of cl
 >    - Location
 > 6. Press "OK"
 
-## Changing Olive's Looks
+# Changing Olive's Looks
 Olive supports the `.css` and `.qss` formats for theming.
 
 > 1. On the header menu, hover to **Tools**
@@ -21,4 +21,4 @@ Olive supports the `.css` and `.qss` formats for theming.
 > 4. Enter the directory link to your `.css`/`.qss` file
 > 6. Press "OK"
 
-## Handling Bézier Keyframes
+# Handling Bézier Keyframes
