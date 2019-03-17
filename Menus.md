@@ -1,3 +1,5 @@
+This page covers the Olive's controls and their `hotkey`.
+
 ### File Menu
 
 **New**
