@@ -6,19 +6,13 @@
   * [Menus](Menus)
   * [Timeline](Timeline)
   * [Windows](Windows)
-* How-To
+* General How-To
   * [Create Proxies](Proxies)
   * Theme Olive
   * Bézier Keyframe
-* Effects
-  * [Audio Effects Guide](https://github.com/olive-editor/olive/wiki/Audio-Effects-Guide)
-  * [Video](https://github.com/olive-editor/olive/wiki/Video-Effects)
-    * [Blur](Blur)
-    * [Color](Color)
-    * [Distort](Distort)
-    * [Keying](Keying)
-    * [Render](Render)
-    * [Stylize](Stylize)
+* Effects Guides
+  * [Audio Filter Guide](https://github.com/olive-editor/olive/wiki/Audio-Effects-Guide)
+  * [Video Filter Guide](https://github.com/olive-editor/olive/wiki/Video-Effects)
 * Advanced/Debugging
   * Cross-Platform
     * [About The Project File](https://github.com/olive-editor/olive/wiki/About-The-Project-File)
