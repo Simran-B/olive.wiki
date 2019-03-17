@@ -11,7 +11,7 @@ Add a solid overlay into the video strip.
 - Color
 - Checkerboard Size (If _Checkerboard_ is chosen in the _Type_ parameter)
 
-<br>
+---
 
 ### Text
 
@@ -31,7 +31,7 @@ Add a solid overlay into the video strip.
     - Shadow Softness
     - Shadow Opacity
 
-<br>
+---
 
 ### Timecode
 
