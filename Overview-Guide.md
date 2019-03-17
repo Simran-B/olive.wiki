@@ -1,4 +1,4 @@
-Instructions on some of Olive's functionalities. This is assuming you have already have knowledge on navigation.
+Instructions on Olive's functionalities. This is assuming you have already have knowledge on how to navigate Olive.
 
 # Creating a Proxy
 Not all computers are created equal. Therefore, Olive allows proxy editing of clips, up to 1/16th of the video's resolution.
