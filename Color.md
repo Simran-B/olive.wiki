@@ -21,7 +21,7 @@ Self-explanatory. Each has its own adjustable slider.
 
 ### Invert
 
-Inverts the colors of the rendered video. Adjustable with the _amount_ setting.
+Inverts the colors of the rendered video. Adjustable with the `amount` setting.
 
 ---
 
