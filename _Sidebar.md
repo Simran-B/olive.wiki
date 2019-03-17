@@ -12,7 +12,15 @@
   * Bézier Keyframe
 * Effects Guides
   * [Audio Filter Guide](https://github.com/olive-editor/olive/wiki/Audio-Effects-Guide)
-  * [Video Filter Guide](https://github.com/olive-editor/olive/wiki/Video-Effects)
+* Effects
+  * [Audio](https://github.com/olive-editor/olive/wiki/Audio-Effects-Guide)
+  * [Video](https://github.com/olive-editor/olive/wiki/Video-Effects)
+    * [Blur](Blur)
+    * [Color](Color)
+    * [Distort](Distort)
+    * [Keying](Keying)
+    * [Render](Render)
+    * [Stylize](Stylize)
 * Advanced/Debugging
   * Cross-Platform
     * [About The Project File](https://github.com/olive-editor/olive/wiki/About-The-Project-File)
