@@ -6,7 +6,7 @@ Alter video to look physically different.
 - Amount
 - Center
 
-<br>
+---
 
 ### Corner Pin
 
@@ -19,7 +19,7 @@ Stretches certain corners of a video
 - Bottom Right (x, y)
 - [Toggle] Perspective
 
-<br>
+---
 
 ### Crop
 
@@ -30,19 +30,19 @@ Stretches certain corners of a video
 - Bottom
 - Feather (smooths edges)
 
-<br>
+---
 
 ### Fisheye
 
 Adds on overlapped, bulged copy of the input video. Adjustable with the _size_ parameter.
 
-<br>
+---
 
 ### Flip
 
 Can flip the image horizontally, vertically, or both.
 
-<br>
+---
 
 ### Ripple
 
@@ -56,7 +56,7 @@ Water ripple effect, making the video look watery.
 - Switch: 
 - Center (x, y)
 
-<br>
+---
 
 ### Shake
 
@@ -65,7 +65,7 @@ Water ripple effect, making the video look watery.
 - Rotation
 - Frequency
 
-<br>
+---
 
 ### Sphere
 
@@ -76,7 +76,7 @@ Water ripple effect, making the video look watery.
 - [Toggle] Hide Edges
 - [Toggle] Stretch: Stretches the sphere to the given aspect-ratio
 
-<br>
+---
 
 ### Swirl
 
@@ -85,7 +85,7 @@ Water ripple effect, making the video look watery.
 - Angle
 - Center (x, y)
 
-<br>
+---
 
 ### Tile
 
@@ -97,7 +97,7 @@ Gives your video input a pattern. Useful for motion-based transitions.
 - [Toggle] Mirror X
 - [Toggle] Mirror Y
 
-<br>
+---
 
 ### Transform
 
@@ -136,7 +136,7 @@ Move, resize, rotate, blend, or scale your video.
     - Negation
     - Phoenix
 
-<br>
+---
 
 ### Wave
 
