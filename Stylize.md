@@ -1,11 +1,3 @@
-### Original Image
-
-![original](https://user-images.githubusercontent.com/40442071/53210088-d0ef8e00-35f9-11e9-9d83-afbd0341574a.png)
-
-[Source](https://videos.pexels.com/videos/a-turquoise-in-the-deep-sea-1456685)
-
-<br>
-
 ### Chromatic Aberration
 
 ![ca](https://user-images.githubusercontent.com/40442071/53210086-d0ef8e00-35f9-11e9-947e-513cf02e5374.png)
@@ -24,6 +16,20 @@ Cross Stitch | Inverted Cross Stitch
 ![stitch](https://user-images.githubusercontent.com/40442071/53210466-28422e00-35fb-11e9-9af0-beb997472b84.png) | ![stitchinverted](https://user-images.githubusercontent.com/40442071/53210467-28422e00-35fb-11e9-896e-13e8f90d9a3b.png)
 
 A sewing filter.
+
+**Settings**
+- Size
+- [Toggle] Invert
+
+<br>
+
+### Emboss
+
+Original | Effect
+:---:|:---:
+![Original](https://user-images.githubusercontent.com/40442071/54484518-bd64cb00-4825-11e9-8448-8c69e13a947e.png) | ![Effect](https://user-images.githubusercontent.com/40442071/54484521-c2c21580-4825-11e9-9393-3b87b18ed03a.png)
+
+Makes videos appear "sharper" and text more "carved".
 
 **Settings**
 - Size
