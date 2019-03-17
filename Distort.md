@@ -110,31 +110,8 @@ Move, resize, rotate, blend, or scale your video.
 - Rotation
 - Anchor Point (x, y)
 - Opacity
-- Blend Mode
-    - Normal
-    - Darken
-    - Multiply
-    - Color Burn
-    - Linear Burn
-    - Lighten
-    - Screen
-    - Color Dodge
-    - Linear Dodge (Add)
-    - Overlay
-    - Soft Light
-    - Hard Light
-    - Vivid Light
-    - Linear Light
-    - Pin Light
-    - Hard Mix
-    - Difference
-    - Exclusion
-    - Reflect
-    - Subtract
-    - Average
-    - Glow
-    - Negation
-    - Phoenix
+- Blend Mode: Only "Normal" for now
+ > Note: Blending is subject to major change in the future.
 
 ---
 
