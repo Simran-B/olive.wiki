@@ -10,8 +10,6 @@
   * [Create Proxies](Proxies)
   * Theme Olive
   * Bézier Keyframe
-* Effects Guides
-  * [Audio Filter Guide](https://github.com/olive-editor/olive/wiki/Audio-Effects-Guide)
 * Effects
   * [Audio](https://github.com/olive-editor/olive/wiki/Audio-Effects-Guide)
   * [Video](https://github.com/olive-editor/olive/wiki/Video-Effects)
