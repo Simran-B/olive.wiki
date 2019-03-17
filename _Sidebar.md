@@ -7,7 +7,7 @@
   * [Timeline](Timeline)
   * [Windows](Windows)
 * How-To
-  * [Use Proxies](Proxies)
+  * [Create Proxies](Proxies)
   * Theme Olive
   * Bézier Keyframe
 * Effects
