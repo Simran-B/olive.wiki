@@ -1,13 +1,13 @@
 ### Chromatic Aberration
 
-![ca](https://user-images.githubusercontent.com/40442071/53210086-d0ef8e00-35f9-11e9-947e-513cf02e5374.png)
+<img src="https://user-images.githubusercontent.com/40442071/53210086-d0ef8e00-35f9-11e9-947e-513cf02e5374.png" width="480" height="270">
 
 **Settings**
 - Red Amount
 - Green Amount
 - Blue Amount
 
-<br>
+---
 
 ### Cross Stitch
 
@@ -21,7 +21,7 @@ A sewing filter.
 - Size
 - [Toggle] Invert
 
-<br>
+---
 
 ### Emboss
 
@@ -35,32 +35,32 @@ Makes videos appear "sharper" and text more "carved".
 - Size
 - [Toggle] Invert
 
-<br>
+---
 
 ### Pixelate
 
-![pixelate](https://user-images.githubusercontent.com/40442071/53210488-460f9300-35fb-11e9-8a94-4ceddef5b60b.png)
+<img src="https://user-images.githubusercontent.com/40442071/53210488-460f9300-35fb-11e9-8a94-4ceddef5b60b.png" width="480" height="270">
 
 **Settings**
 - Horizontal Pixels
 - Vertical Pixels
 - [Toggle] Bypass
 
-<br>
+---
 
 ### Posterize
 
-![posterize](https://user-images.githubusercontent.com/40442071/53210510-5c1d5380-35fb-11e9-894f-f7cd1debebcf.png)
+<img src="https://user-images.githubusercontent.com/40442071/53210510-5c1d5380-35fb-11e9-894f-f7cd1debebcf.png" width="480" height="270">
 
 **Settings**
 - Colors: Limits amount of colors in the video
 - Gamma
 
-<br>
+---
 
 ### Toonify
 
-![toonify](https://user-images.githubusercontent.com/40442071/53210529-6ccdc980-35fb-11e9-9d39-351e0525872c.png)
+<img src="https://user-images.githubusercontent.com/40442071/53210529-6ccdc980-35fb-11e9-9d39-351e0525872c.png" width="480" height="270">
 
 Cartoon filter.
 
@@ -71,7 +71,7 @@ Cartoon filter.
 - Edge Tolerance
 - Edge Strength
 
-<br>
+---
 
 ### Vignette
 
@@ -85,12 +85,10 @@ Vignette | Circular Vignette
 - Softness
 - [Toggle] Circular
 
-<br>
+---
 
 ### Volumetric Light
 
-![volumetric light](https://user-images.githubusercontent.com/40442071/53210674-e2d23080-35fb-11e9-853a-cecfe2bca749.png)
+<img src="https://user-images.githubusercontent.com/40442071/53210674-e2d23080-35fb-11e9-853a-cecfe2bca749.png" width="480" height="270">
 
 God-ray effect, adjustable with the _Amount_ parameter.
-
-<br>
