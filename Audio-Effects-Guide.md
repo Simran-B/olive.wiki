@@ -1,6 +1,4 @@
-## Built-In Effects and VST2
-
-Olive has a handful of basic effects to tune audio. Olive also supports the input of VST2 plugins.
+Olive has a handful of basic effects to tune audio. Olive also supports hosting VST2 plugins.
 
 ### Fill Left/Right
 
