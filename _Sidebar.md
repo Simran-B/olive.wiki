@@ -6,10 +6,7 @@
   * [Menus](Menus)
   * [Timeline](Timeline)
   * [Windows](Windows)
-* General How-To
-  * [Create Proxies](Proxies)
-  * Theme Olive
-  * Bézier Keyframe
+* [Overview Guide](https://github.com/olive-editor/olive/wiki/Overview-Guide)
 * Effects
   * [Audio](https://github.com/olive-editor/olive/wiki/Audio-Effects-Guide)
   * [Video](https://github.com/olive-editor/olive/wiki/Video-Effects)
