@@ -11,21 +11,23 @@
 - Blacks Brightness (value ranges from 0 to 100)
 - Saturation
 
-<br>
+---
 
 ### Hue/Saturation/Brightness
 
 Self-explanatory. Each has its own adjustable slider.
 
-<br>
+---
 
 ### Invert
 
-Adjustable with the _Amount_ parameter.
+Inverts the colors of the rendered video. Adjustable with the _Amount_ parameter.
 
-<br>
+---
 
 ### Noise
+
+Generates random noise on top of the audio.
 
 **Settings**
 - Amount (maximum value is 100)
