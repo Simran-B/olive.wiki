@@ -18,8 +18,8 @@ Olive will copy every debug message from debug log to the terminal window, plus 
 
 # Backtracing a crash with GDB [ Windows / Linux / pre-Mojave macOS ]
 
-***TODO*** Have someone test this on an actual Mac, even though Xcode ships with LLDB so that might be easier to do.
-***TODO*** Have someone confirm for me if MSY
+***TODO*** Have someone test this on an actual Mac, even though Xcode ships with LLDB so that might be easier to do.  
+***TODO*** Have someone confirm for me if MSYS2 utils are available on the default command prompt and if MSYS shell can run .EXEs from the filesystem.
 
 Using this method, it is possible for the developers to pinpoint the specific function that caused the crash. 
 
