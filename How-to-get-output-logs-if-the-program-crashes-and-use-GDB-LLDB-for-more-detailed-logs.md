@@ -16,9 +16,10 @@ That's why, besides the Debug Log window, Olive outputs the log to the terminal,
 
 Olive will copy every debug message from debug log to the terminal window, plus additional details, so even if the program crashes, one can still copy the log, using `Ctrl+Shft+C` (Linux) or `Cmd+C` (Mac).
 
-# Backtracing a crash with GDB [ Linux / pre-Mojave macOS ]
+# Backtracing a crash with GDB [ Windows / Linux / pre-Mojave macOS ]
 
 ***TODO*** Have someone test this on an actual Mac, even though Xcode ships with LLDB so that might be easier to do.
+***TODO*** Have someone confirm for me if MSY
 
 Using this method, it is possible for the developers to pinpoint the specific function that caused the crash. 
 
@@ -28,6 +29,7 @@ First of all, you need GDB:
 * Ubuntu/LinuxMint: `sudo apt install gdb`
 * Arch Linux: `sudo pacman -S gdb`
 * macOS: [install Homebrew](https://brew.sh/) and run `brew install gdb` on a terminal.
+* Windows: [install MSYS2](https://www.msys2.org/) and run, on the MSYS shell, `pacman -S mingw-w64-x86_64-gdb`.
 
 1. Launch Olive through gdb using a terminal.
 ```
