@@ -23,13 +23,13 @@ Olive supports the `.css` and `.qss` formats for theming.
 
 # Using The Graph Editor
 
-Olive's smooth keyframe interpolation is based on the [Bézier curve](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Animation). The animation system is similar to [Blender's F-Curves](https://docs.blender.org/manual/en/latest/editors/graph_editor/fcurves/introduction.html). In this document, I will try my best to instruct on how to alter these curves in unique ways and provide examples.
+Olive's smooth keyframes use the [Bézier curve](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Animation), similar to [Blender's F-Curves](https://docs.blender.org/manual/en/latest/editors/graph_editor/fcurves/introduction.html). In this document, I will try my best to instruct on how to alter these curves in unique ways and provide examples.
 
 Modified excerpt from [this review of Olive concerning keyframes](https://www.reddit.com/r/olive/comments/b284xt/my_experience_with_olive_editor/)
 
 > The program brings a speedframe editor for a keyframe (in graphical format) that is VERY BAD, being horrible since selecting the keyframe to change the speed and **being almost impossible to make an "S" curve to smooth the animation**, I lost a lot of time to cheer and I think this is something crucial for the program being a huge differential for the competitors.
 
-Creating interpolations such as the "S" curve is trivial. Animating requires practice to adapt to because there is no hand-holding.
+Creating the "S" curve is trivial in Olive and Blender. Animating requires practice because there is no hand-holding.
 
 **Default Movement Controls**
 
