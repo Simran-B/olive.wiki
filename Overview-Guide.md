@@ -22,3 +22,19 @@ Olive supports the `.css` and `.qss` formats for theming.
 > 6. Press "OK"
 
 # Handling Bézier Keyframes
+
+Olive's smooth keyframe interpolation is based on the [Bézier curve](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Animation), similar to [Blender's F-Curves](https://docs.blender.org/manual/en/latest/editors/graph_editor/fcurves/introduction.html).
+
+Modified snippet from [this review of Olive concerning keyframes](https://www.reddit.com/r/olive/comments/b284xt/my_experience_with_olive_editor/)
+
+```
+The program brings a A speedframe editor for a keyframe (in graphical format) that is VERY BAD, being horrible since
+selecting the keyframe to change the speed and being almost impossible to make an "S" curve to smooth the animation,
+I lost a lot of time to cheer and I think this is something crucial for the program being a huge differential for the
+competitors
+```
+
+Creating interpolations such as the "S" curves is trivial. However, it takes practice to get used to as there is no hand-holding in Olive's animation.
+
+
+
