@@ -47,20 +47,50 @@ This is an example the standard Bézier interpolation you will encounter by defa
 
 ---
 
+**Moving an individual handle**
+
+In this example, I pressed `Ctrl` and dragged the center keyframe's _left_ handle.
+
+![olive-editor_OpZAqp9UgT](https://user-images.githubusercontent.com/40442071/54862644-01ab0c00-4cfb-11e9-9114-58116a7d9593.png)
+
+---
+
 **Horizontally Scale Keyframes**
 
-Press `Shift+RMB` and drag the desired keyframe handle. Doing so would horizontally scale keyframes from both sides. In this picture, I pressed `Shift+RMB` and dragged the center keyframe's _left_ handle.
+In this example, I pressed `Shift+RMB` and dragged the center keyframe's _left_ handle.
 
 ![image](https://user-images.githubusercontent.com/40442071/54862704-cd841b00-4cfb-11e9-9ec4-a57625ec567d.png)
 
-You can also horizontally scale keyframes on individual handles as well by pressing `CTRL+Shift` and dragging the desired keyframe. In this example, I also dragged the center keyframe's _left_ handle to demonstrate the difference.
+You can also do the same for individual handles by pressing `CTRL+Shift` and dragging the desired keyframe. In this example, I also dragged the center keyframe's _left_ handle to demonstrate its difference from the picture above.
 
 ![olive-editor_eYwwWybnx8](https://user-images.githubusercontent.com/40442071/54862788-e9d48780-4cfc-11e9-9ab5-746f99750269.png)
 
 ---
 
-**Moving an individual handle**
+**Smooth "Wave" Curve**
 
-Hold `Ctrl` and drag the desired handle. The result should look like this:
+To make a wave curve, you need to have three keyframes
+* One for the starting time
+* One for the estimated midpoint (this is important if you want your keyframes to have smooth easing)
+* One for the ending time
 
-![olive-editor_OpZAqp9UgT](https://user-images.githubusercontent.com/40442071/54862644-01ab0c00-4cfb-11e9-9114-58116a7d9593.png)
+Drag a handle of the **center keyframe** to configure your interpolation. The closer it is to 90 degrees, the more "dramatic" your easing becomes.
+
+![olive-editor_NymK2I9136](https://user-images.githubusercontent.com/40442071/54862898-8c413a80-4cfe-11e9-8374-f20caa22e00f.png)
+
+---
+
+**Smooth "S" Curve**
+
+Like the "wave" curve, you also need three keyframes
+* One for the starting time
+* One for the estimated midpoint (this is important if you want your keyframes to have smooth easing)
+* One for the ending time
+
+In this example, I pressed `Shift` and dragged the center keyframe's _left_ handle to the right.
+
+![olive-editor_Lys67sniRG](https://user-images.githubusercontent.com/40442071/54863077-f78c0c00-4d00-11e9-86c8-6830e1f050b5.png)
+
+You can exaggerate the "S" curve by dragging the handle of the center keyframe without pressing `Shift`.
+
+![olive-editor_xM8EidnRej](https://user-images.githubusercontent.com/40442071/54863313-50a96f00-4d04-11e9-8e23-19524f34907c.png)
