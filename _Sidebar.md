@@ -1,5 +1,5 @@
 # [Home](Home)
-# [Frequently Asked Questions](https://github.com/olive-editor/olive/wiki/Frequently-Asked-Questions)
+# [Frequently Asked Questions](Frequently-Asked-Questions)
 # [Video Tutorials](Video-Tutorials)
 # Guides/Info
 * Navigation
@@ -7,10 +7,10 @@
   * [Menus](Menus)
   * [Timeline](Timeline)
   * [Windows](Windows)
-* [Overview Guide](https://github.com/olive-editor/olive/wiki/Overview-Guide)
+* [Overview Guide](Overview-Guide)
 * Effects
-  * [Audio](https://github.com/olive-editor/olive/wiki/Audio-Effects-Guide)
-  * [Video](https://github.com/olive-editor/olive/wiki/Video-Effects)
+  * [Audio](Audio-Effects-Guide)
+  * [Video](Video-Effects)
     * [Blur](Blur)
     * [Color](Color)
     * [Distort](Distort)
@@ -19,10 +19,10 @@
     * [Stylize](Stylize)
 * Advanced/Debugging
   * Cross-Platform
-    * [About The Project File](https://github.com/olive-editor/olive/wiki/About-The-Project-File)
+    * [About The Project File](About-The-Project-File)
     * [Creating Translations](Translations)
-    * [How to get output logs](https://github.com/olive-editor/olive/wiki/How-to-get-output-logs-if-the-program-crashes-and-use-GDB-LLDB-for-more-detailed-logs)
+    * [How to get output logs](How-to-get-output-logs-if-the-program-crashes-and-use-GDB-LLDB-for-more-detailed-logs)
   * Windows
-    * [Downgrading GCC in case of compile errors](https://github.com/olive-editor/olive/wiki/Downgrading-Windows-GCC-in-case-of-Compiling-Error-(8.3-to-8.2))
+    * [Downgrading GCC in case of compile errors](Downgrading-Windows-GCC-in-case-of-Compiling-Error-(8.3-to-8.2))
   * Mac
   * Linux
