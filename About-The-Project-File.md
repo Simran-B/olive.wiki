@@ -8,7 +8,7 @@ This is a standard, XML v.1.0 file that represents a project file that can be wr
 
 The project data is contained within a single `<project>` node which houses all the links to the media files, the sequence data, and other project data.
 
-This file has a MIME type of `org.olivevideoeditor.Olive`.
+This file has a MIME type of `application/vnd.olive-project`.
 
 # XML Elements
 
