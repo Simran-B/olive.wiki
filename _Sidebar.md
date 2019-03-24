@@ -1,5 +1,6 @@
 # [Home](Home)
 # [Frequently Asked Questions](https://github.com/olive-editor/olive/wiki/Frequently-Asked-Questions)
+# [Video Tutorials](Video-Tutorials)
 # Guides/Info
 * Navigation
   * Color Management
