@@ -3,7 +3,6 @@
 # [Video Tutorials](Video-Tutorials)
 # Guides/Info
 * Navigation
-  * Color Management
   * [Menus](Menus)
   * [Timeline](Timeline)
   * [Windows](Windows)
