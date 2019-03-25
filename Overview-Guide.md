@@ -61,7 +61,7 @@ In this example, I pressed `Shift+RMB` and dragged the center keyframe's _left_ 
 
 ![image](https://user-images.githubusercontent.com/40442071/54862704-cd841b00-4cfb-11e9-9ec4-a57625ec567d.png)
 
-You can also do the same for individual handles by pressing `CTRL+Shift` and dragging the desired keyframe. In this example, I also dragged the center keyframe's _left_ handle to demonstrate its difference from the picture above.
+You can also do the same for individual handles by pressing `CTRL+Shift` and dragging the desired keyframe. I also dragged the center keyframe's _left_ handle to demonstrate its difference from the picture above.
 
 ![olive-editor_eYwwWybnx8](https://user-images.githubusercontent.com/40442071/54862788-e9d48780-4cfc-11e9-9ab5-746f99750269.png)
 
