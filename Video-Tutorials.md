@@ -6,6 +6,10 @@ https://youtu.be/IEmAnLzrrqY
 
 https://youtu.be/2ztNV7dZJTc
 
+"Olive Video Editor - Create a Photo Slideshow in Seconds"  (_Luca CyberJabba_)
+
+https://youtu.be/ypldwJjxYoM
+
 ***
 
 "How I Use Olive to Make the Pokemon Crystal Clear Videos" (_MustardPig_)
