@@ -1,6 +1,6 @@
 Welcome to the Olive wiki!
 
-**Olive** is a free and open-source NLE. Olive is in Alpha stage, so expect bugs/crashes and feel free to report them. Currently Linux, Mac and Windows Builds are available.
+**Olive** is a free and open-source NLE. Olive is in Alpha stage, so expect bugs/crashes and feel free to report them. Builds for Linux, Mac, and Windows are available.
 
 * [Official Olive Builds](https://github.com/olive-editor/olive/releases)
 * [Building Olive Manually](https://olivevideoeditor.org/compile.php)
