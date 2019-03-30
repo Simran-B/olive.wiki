@@ -10,4 +10,4 @@ Writing shaders is another way to contribute to Olive if you do not know C++ pro
 
 **Community Repositories**
 
-- [_cgvirus'_ Community Effects](https://github.com/cgvirus/Olive-Editor-Community-Effects)
+- [_cgvirus'_ Olive Community Effects](https://github.com/cgvirus/Olive-Editor-Community-Effects)
