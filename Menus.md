@@ -186,27 +186,13 @@ Display or hide the following windows:
 
 ### Tools Menu
 
-The tools menu also handles timeline tools and Olive's preference. The tools menu also has checkboxes for enabling/disabling
-
-- Snapping
-- Selecting Also Seeks
-- Edit Tool Also Seeks
-- Edit Tool Selects Links
-- Seek Also Selects
-- Seek to the End of Pastes
-- Scroll Wheel Zooms
-- Drag Files to Timeline
-- Auto-Scale By Default
-- Seek to Import
-- Audio Scrubbing
-- Drop on Media to Replace
-- Hover Focus
-- Ask For Name When Setting Marker
+The tools menu also handles timeline tools and Olive's preference. The tools menu also configures/does the following..
+- [Toggle] Enable Snapping
+- Auto-Cut Silence
 - No Auto-Scroll
 - Page Auto-Scroll
 - Smooth Auto-Scroll
-
-**Preferences** `Ctrl+.`
+- Preferences `Ctrl+.`
 
 ***
 
