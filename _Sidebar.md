@@ -10,12 +10,6 @@
 * Effects
   * [Audio](Audio-Effects-Guide)
   * [Video](Video-Effects)
-    * [Blur](Blur)
-    * [Color](Color)
-    * [Distort](Distort)
-    * [Keying](Keying)
-    * [Render](Render)
-    * [Stylize](Stylize)
 * Advanced/Debugging
   * Cross-Platform
     * [About The Project File](About-The-Project-File)
