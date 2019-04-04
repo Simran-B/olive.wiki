@@ -27,7 +27,7 @@ The media viewer allows previewing of input content from the _Project_ window. T
 
 The sequence viewer is the preview of the rendered result of your editing.
 
----
+<br>
 
 ## Preferences
 
