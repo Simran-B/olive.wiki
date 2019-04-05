@@ -8,4 +8,4 @@ For these reasons and more, Olive will be discontinuing Frei0r support within th
 
 Apologies for any inconvenience this causes, but this will make a better Olive for the future.
 
-Watch the `furtherocio` branch. Frei0r support has been removed from it already and should be getting merged into `master` within the next month or two.
+For more information, watch the `furtherocio` branch. Frei0r support has been removed from it already and should be getting merged into `master` within the next month or two.
