@@ -1,3 +1,7 @@
+### [Frei0r Support EOL](https://github.com/olive-editor/olive/wiki/Frei0r-Support-EOL)
+
+---
+
 Welcome to the Olive wiki!
 
 **Olive** is a free and open-source NLE. Olive is in Alpha stage, so expect bugs/crashes and feel free to report them. Builds for Linux, Mac, and Windows are available.
