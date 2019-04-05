@@ -7,3 +7,5 @@ Frei0r was always kind of the black sheep of the pipeline. The vast majority of 
 For these reasons and more, Olive will be discontinuing Frei0r support within the next two months. At the end of the day, Frei0r is just image processing and a good chunk of Frei0r effects can (and probably will) be implemented in GLSL much faster and more future proof.
 
 Apologies for any inconvenience this causes, but this will make a better Olive for the future.
+
+Watch the `furtherocio` branch. Frei0r support has been removed from it already and should be getting merged into `master` within the next month or two.
