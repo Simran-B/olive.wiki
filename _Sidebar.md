@@ -8,7 +8,7 @@
   * [Windows](Windows)
 * [Overview Guide](Overview-Guide)
 * Effects
-  * [Audio](Audio-Effects-Guide)
+  * [Audio](Audio-Effects)
   * [Video](Video-Effects)
 * Advanced/Debugging
   * Cross-Platform
