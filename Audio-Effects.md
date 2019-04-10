@@ -31,3 +31,9 @@ Hosts a custom VST effect on the selected audio strip. Olive also has interface 
 Here should have a table of free (ideally open-source) VST2 plugins compatible with Olive. Can be sorted by license.
 
 [OpenAudio](https://github.com/webprofusion/OpenAudio) is a good resource for finding open-source VST2 plugins.
+
+## REFERENCE
+
+- https://github.com/Sangeppato/wine-vst
+- https://github.com/pycebs/linux-vst
+- https://github.com/nodiscc/awesome-linuxaudio
