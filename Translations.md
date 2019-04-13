@@ -18,4 +18,20 @@ lupdate olive.pro -ts <ts-file>
 
 4. Use Qt Linguist (`linguist`) to translate the TS file created above. After opening the TS file, Linguist will display all visible strings in Olive so you can provide a translation for each one. The default target language for a TS file is not always correct, so you may need to set it manually with Edit > Translation File Settings.
 
-5. Once you've finished translating the file, that's it! It can be folded into the Olive project. The preferred method of doing this is using a Git pull request, however filing an issue with the TS file attached is also acceptable.
+5. While translating, you can test your translation in Olive. Firstly, you'll need to convert the TS file into a QM file (essentially a more optimized version of the TS file that can be loaded at runtime). To do this, run the following command:
+
+```
+lrelease <ts-file> -qm <qm-file>
+```
+
+`<ts-file>` is the TS file you're currently working on and `<qm-file>` is the filename of the QM file you wish to generate. Like `lupdate`, `lrelease` should come with Qt Linguist automatically.
+
+After generating a QM file, you can set Olive to load it by running it from command line with the following parameter:
+
+```
+olive-editor --translation <qm-file>
+```
+
+This will tell Olive to load your translation for that session instead of whatever is configured.
+
+6. Once you've finished translating the file, that's it! It can be folded into the Olive project. The preferred method of doing this is using a Git pull request, however filing an issue with the TS file attached is also acceptable.
