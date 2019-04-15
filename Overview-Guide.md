@@ -21,6 +21,8 @@ Olive supports the `.css` and `.qss` formats for theming.
 > 4. Enter the directory link to your `.css`/`.qss` file
 > 6. Press "OK"
 
+A repository with Olive-specific themes can be found [here](https://github.com/ZoomTen/olive-themes).
+
 # Using The Graph Editor
 
 Olive's smooth keyframes use the [Bézier curve](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Animation), similar to [Blender's F-Curves](https://docs.blender.org/manual/en/latest/editors/graph_editor/fcurves/introduction.html). In this document, I will try my best to instruct on how to alter these curves in unique ways and provide examples.
