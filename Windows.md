@@ -87,3 +87,7 @@ Behavior has a number of options for users to toggle..
 In this tab, you can..
 - Search and edit Olive's shortcuts
 - Import, Export, and reset shortcut configurations
+
+### REFERENCE
+
+- https://github.com/ZoomTen/olive-themes
