@@ -1,3 +1,15 @@
+<p><a href="https://youtu.be/ee04vna0_eU" target="_blank">
+<img src="https://img.youtube.com/vi/ee04vna0_eU/mqdefault.jpg"><br>
+Edit Videos for Free - Olive Beginner Tutorial</a> (14:35)<p>
+
+<p><a href="https://www.youtube.com/watch?v=oZ-WR_CueKQ" target="_blank">
+<img src="https://img.youtube.com/vi/oZ-WR_CueKQ/mqdefault.jpg"><br>
+Getting Started with Olive - Video Editing Tutorial for Beginners</a> (18:25)<p>
+
+<p><a href="https://www.youtube.com/watch?v=wvVIpzHot5I" target="_blank">
+<img src="https://img.youtube.com/vi/wvVIpzHot5I/mqdefault.jpg"><br>
+Keyframe Video Animations and Effects - Olive Tutorial</a> (6:30)<p>
+
 "Olive Video Editor in 10 Steps and Few Minutes" (_Luca CyberJabba_)
 
 https://youtu.be/IEmAnLzrrqY
