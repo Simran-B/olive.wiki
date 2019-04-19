@@ -8,7 +8,12 @@ Follow these steps to create your own translation of Olive.
 
 2. Get a copy of the Olive Git repository. This can be by cloning/forking if you're familiar with Git, or simply downloading a ZIP and extracting if you aren't.
 
-3. In a command line, browse to the Olive source code and run `lupdate` to generate a new language file for you to edit:
+3. In a command line, browse to the Olive source code run `qmake` and then `lupdate` to generate a new language file for you to edit:
+
+```
+qmake
+```
+If the command line spits out something along the lines of 'qmake' No such file or directory. You will have to download Qt from [here](https://www.qt.io/download) and run the command again.
 
 ```
 lupdate olive.pro -ts <ts-file>
