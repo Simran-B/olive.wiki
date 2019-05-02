@@ -1,1 +1,1 @@
-Welcome to the olive wiki!
+Welcome to the Olive wiki!
