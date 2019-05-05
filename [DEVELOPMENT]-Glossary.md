@@ -1,18 +1,20 @@
 # Common
-### Conform
-The process of collecting, assembling, and ordering images from a list.
 ### Frame
 A single image.
 ### Sequence
 A series of still frames.
 ### Directed Acyclic Graph (DAG)
 An internal software-specific model defining the structure of stored variables and entities within the application. Contains a flow chart-like description of entities at the software model level. Does not loop back upon itself, hence "acyclic".
+## Pixel / Colour Management
 ### Display
 Describes the display colorimetry that a particular window / GUI component is being displayed on.
 ### View
 A particular rendering of the internal data or colour representation, designed for the display chosen above.
 ### Look
 A creative / aesthetic twist on the view above.
+## Editorial / Post Production
+### Conform
+The process of collecting, assembling, and ordering images from a list.
 ### Offline
 In editorial / post production terminology, a lower quality version of the internal data that reasonably approximates how the data will look when rendered for final. Trade offs are made to accommodate realtime interaction needs over highest possible quality. This is opposite to the terminology laid out by rendering engines, where offline indicates highest, non-realtime quality.
 ### Online
