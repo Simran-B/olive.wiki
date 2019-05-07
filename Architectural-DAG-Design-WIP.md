@@ -48,6 +48,6 @@ playhead_in(playhead_TC, Image):
     // Apply this vertex Processing
     process(playhead_TC, image)
   // Pass to next vertex
-  playhead_out(playhead_TC, Image
-
-  [[images/dag-with-blur.png]]
+  playhead_out(playhead_TC, Image)
+```
+[[images/dag-with-blur.png]]
