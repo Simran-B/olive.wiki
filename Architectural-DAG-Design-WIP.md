@@ -41,11 +41,11 @@ _Example: The TC flows into a Playhead In point on a vertex. The vertex passed i
 ```
 playhead_in(playhead_TC, Image):
   foreach TC in channel_in to _out:
-    // Apply this vertex Processing
-    process(playhead_TC, image)
     // Pass to next processing vertex
     process_out(playhead_TC, image)
     // Return from the sub vertices
     process_in(playhead_TC)
+    // Apply this vertex Processing
+    process(playhead_TC, image)
   // Pass to next vertex
   playhead_out(playhead_TC, Image
