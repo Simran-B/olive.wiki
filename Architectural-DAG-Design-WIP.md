@@ -51,3 +51,4 @@ playhead_in(playhead_TC, Image):
   playhead_out(playhead_TC, Image)
 ```
 [[images/dag-with-blur.png]]
+[[images/dag-with-merge.png]]
