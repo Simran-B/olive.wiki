@@ -31,9 +31,9 @@ Media in TC point, relative to the frames of the media. Set by author.
 Media in TC point, relative to the frames of the media. Set by author.
 
 _Example: Author changes the relative in or out to a subset of frames from a super set._
-### Process Out (TC, Image)
+### Process Out (TC, Image, Processor Arguments Vector(?))
 Processing path for adjusting the image buffer. Flows in from Playhead In to Processing Out, down through subsequence vertices via their Processing In to their respective outs.
-### Processing In (TC, Image)
+### Processing In (TC, Image, Processor Arguments Vector(?))
 Processing path for adjusting the image buffer. Flows in from Playhead In to Processing Out, down through subsequence vertices via their Processing In to their respective outs.
 
 _Example: The TC flows into a Playhead In point on a vertex. The vertex passed it out the processing out, and it returns via the processing in. In the event that there are no vertices chained into the root vertex, the processing out points to processing in, and becomes a no-operation._
@@ -46,7 +46,7 @@ playhead_in(playhead_TC, Image):
     // Return from the sub vertices
     process_in(playhead_TC)
     // Apply this vertex Processing
-    process(playhead_TC, image)
+    process(playhead_TC, image, arguments)
   // Pass to next vertex
   playhead_out(playhead_TC, Image)
 ```
