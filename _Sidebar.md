@@ -21,4 +21,3 @@
   * Linux
 * Work in Progress
   * [Glossary](Glossary-WIP)
-  * [Architectural DAG Design](Architectural-DAG-Design-WIP)
