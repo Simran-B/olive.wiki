@@ -19,4 +19,6 @@
     * [Downgrading GCC in case of compile errors](Downgrading-Windows-GCC-in-case-of-Compiling-Error-(8.3-to-8.2))
   * Mac
   * Linux
-* [Glossary WIP](Glossary-WIP)
+* WIP
+  * [Glossary](Glossary-WIP)
+  * [Architectural DAG Design](Architectural-DAG-Design-WIP)
