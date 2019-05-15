@@ -88,6 +88,7 @@ In this tab, you can..
 - Search and edit Olive's shortcuts
 - Import, Export, and reset shortcut configurations
 
-### REFERENCE
+---
 
+### References
 - https://github.com/ZoomTen/olive-themes
