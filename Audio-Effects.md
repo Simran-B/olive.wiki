@@ -24,16 +24,10 @@ Adjusts the quietness or loudness of audio strips.
 
 Hosts a custom VST effect on the selected audio strip. Olive also has interface support for VST 2.X plugins.
 
-<br>
+---
 
-## Compatible VST 2.x Plugins
-
-Here should have a table of free (ideally open-source) VST2 plugins compatible with Olive. Can be sorted by license.
-
-[OpenAudio](https://github.com/webprofusion/OpenAudio) is a good resource for finding open-source VST2 plugins.
-
-## REFERENCE
-
+### References
+- https://github.com/webprofusion/OpenAudio
 - https://github.com/Sangeppato/wine-vst
 - https://github.com/pycebs/linux-vst
 - https://github.com/nodiscc/awesome-linuxaudio
