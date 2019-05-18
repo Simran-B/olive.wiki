@@ -1,17 +1,12 @@
 Welcome to the Olive wiki!
 
-**Olive** is a free and open-source NLE. Olive is in Alpha stage, so expect bugs/crashes and feel free to report them. Builds for Linux, Mac, and Windows are available.
-
 At the moment, most of the information here is for v0.1.0 (git hash 1e3cf53), as Olive is currently undergoing a major overhaul, including a new "node editing" system. The wiki will contain new info once it's finalized, so stay tuned.
 
-* [Official Olive Builds](https://github.com/olive-editor/olive/releases)
-* [Building Olive Manually](https://olivevideoeditor.org/compile.php)
-
-There are a few guides and information about Olive:
+Information about Olive:
 * [Overview Guide](https://github.com/olive-editor/olive/wiki/Overview-Guide)
 * [About the Olive Project File (.ove)](https://github.com/olive-editor/olive/wiki/About-The-Project-File)
 
-The following are available for support questions:
+For support questions:
 * [Olive Discord](https://discordapp.com/invite/4Ae9KZn)
 * [Olive Subreddit](https://www.reddit.com/r/olive/)
 
