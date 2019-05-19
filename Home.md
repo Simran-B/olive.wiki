@@ -1,6 +1,6 @@
 Welcome to the Olive wiki!
 
-At the moment, most of the information here is for v0.1.0 (git hash 1e3cf53), as Olive is currently undergoing a major overhaul, including a new "node editing" system. The wiki will contain new info once it's finalized, so stay tuned.
+At the moment, most of the information here is for [v0.1.0](https://github.com/olive-editor/olive/releases/tag/0.1.0) (git hash 1e3cf53), as Olive is currently undergoing a major overhaul, including a new "node editing" system. The wiki will contain new info once it's finalized, so stay tuned.
 
 Information about Olive:
 * [Overview Guide](https://github.com/olive-editor/olive/wiki/Overview-Guide)
