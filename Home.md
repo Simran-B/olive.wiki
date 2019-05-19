@@ -14,3 +14,10 @@ For contributors:
 * Localization: [Creating Translations](Translations)
 * Testing and reporting issues: [How to get output logs](https://github.com/olive-editor/olive/wiki/How-to-get-output-logs-if-the-program-crashes-and-use-GDB-LLDB-for-more-detailed-logs)
 * Contributing code: [Code Documentation](http://olivevideoeditor.org/doxygen/)
+
+---
+
+Community links (*unofficial*):
+* Facebook ([page](https://www.facebook.com/olivevideoeditor/), [group](https://www.facebook.com/groups/olivevideoeditor/)) 
+* [Telegram](https://t.me/joinchat/I4MhmRWpQ_sfwC4gJduzmg)
+* [Minds](https://www.minds.com/groups/profile/974740405659222016/feed)
