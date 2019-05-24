@@ -1,9 +1,9 @@
 # Common
 ### Frame
 A single image.
-### Sequence
+### Clip
 A series of still frames.
-### Directed Acyclic Graph (DAG)
+Directed Acyclic Graph (DAG)
 An internal software-specific model defining the structure of stored variables and entities within the application. Contains a flow chart-like description of entities at the software model level. Does not loop back upon itself, hence "acyclic".
 ## Pixel / Colour Management
 ### Display
@@ -34,10 +34,10 @@ A UI element in the Flow View which shows how information flows between two Node
 #### Node
 A UI element in the Flow View which represents a singular entity.
 ### Timeline Panel
-Audience-facing graphical representation of relevant DAG vertices. Contains Channels and Strips. Primary view purpose is to reveal temporal relationships between Strips and Channels.
-#### Strip
+Audience-facing graphical representation of relevant DAG vertices. Contains Tracks, which contain Clips. Primary view purpose is to reveal temporal relationships between Clips and Tracks.
+#### Clip
 Graphical representation of an interactive element in the Timeline. It can be manipulated along time left and right, as well as changed in length, and other such interactive needs.
-#### Channel
-Graphical representation of a single track upon which strips can be placed and manipulated.
+#### Track
+Graphical representation of a reel or channel upon which Clips can be placed and manipulated.
 ### Display Panel
 Visual output of imagery.
