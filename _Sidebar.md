@@ -17,8 +17,6 @@
     * [How to get output logs](How-to-get-output-logs-if-the-program-crashes-and-use-GDB-LLDB-for-more-detailed-logs)
   * Windows
     * [Downgrading GCC in case of compile errors](Downgrading-Windows-GCC-in-case-of-Compiling-Error-(8.3-to-8.2))
-  * Mac
-  * Linux
 * Work in Progress
   * [Glossary](Glossary-WIP)
   * [Architectural DAG Design](Architectural-DAG-Design-WIP)
