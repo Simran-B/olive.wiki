@@ -1,3 +1,5 @@
+[Índice de contenidos](https://github.com/olive-editor/olive/wiki/es)
+
 ## Interfaz de usuario
 
 Este es el espacio que nos ofrece la aplicación para poder trabajar nuestros proyectos de vídeo, como podemos apreciar es una interfaz de usuario clásica en este tipo de aplicaciones.
@@ -16,3 +18,5 @@ En la siguiente imagen he numerado los espacios y a continuación explico su com
     * Pestaña donde se muestran y se insertan los efectos y transiciones de los clips seleccionados, _los parámetros se muestran a la izquierda y a la derecha de éste tenemos el espacio donde visualizamos los fotogramas clave._
 4. Espacio del visor de Secuencias: Este es el monitor donde visualizamos la secuencia que estamos trabajando en la línea de tiempo.
 5. La línea de tiempo, el lienzo donde insertamos los clips y trabajamos la edición de nuestro proyecto. A la izquierda de este espacio tenemos los accesos a las herramientas de edición y a la derecha se muestran los indicadores del nivel de la señal de audio.
+
+[Índice de contenidos](https://github.com/olive-editor/olive/wiki/es) - [Siguiente página (Menús)](https://github.com/olive-editor/olive/wiki/es-menus)
