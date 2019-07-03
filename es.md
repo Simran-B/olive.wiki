@@ -1,5 +1,5 @@
 # Manual de usuario del editor de vídeo Olive
-## Indice de contenidos
+## Índice de contenidos
 * [Interfaz de usuario (introducción)](https://github.com/olive-editor/olive/wiki/es-interfaz) 
 * [Menús](https://github.com/olive-editor/olive/wiki/es-menus)
     * Archivo
