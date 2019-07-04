@@ -21,6 +21,6 @@
   * [Glossary](Glossary-WIP)
   * [Architectural DAG Design](Architectural-DAG-Design-WIP)
 ***
-Other languages
+### Other languages
 
-[Índice del Manual de Usuario en Español](https://github.com/olive-editor/olive/wiki/es)
+* [Índice del Manual de Usuario en Español](https://github.com/olive-editor/olive/wiki/es)
