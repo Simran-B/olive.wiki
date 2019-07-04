@@ -2,6 +2,8 @@
 
 ## Menús
 
+![Menús Olive Vídeo Editor](https://olivevideoeditor639es.files.wordpress.com/2019/07/olive_menus_01.png)
+
 _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
 * ### **Archivo:**
@@ -160,6 +162,19 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
 * ### Ventana
 
-    * 
+    ![Menús Olive Video Editor - Ventana](https://olivevideoeditor639es.files.wordpress.com/2019/07/olive_menus_ventana_02.png)
+
+    En este menú en la parte de arriba tenemos los conmutadores para activar y desactivar la visualización de los diferentes paneles de la interfaz. Esto es muy útil cuando estamos trabajando en un determinado panel el poder cerrar de manera sencilla los que no precisamos para tener mayor espacio y volverlos a abrir cuando volvamos a necesitarlos.
+    
+    * **Maximizar Panel:** Maximiza el panel activo.
+
+    * **Bloquear Paneles:** Muy útil para mantener fija la configuración de los paneles.
+
+    * **Restaurar valores por defecto de la interfaz:** Se agradece este comando que en caso de desconfigurar la interfaz de usuario de una manera rápida recuperamos su aspecto por defecto.
+
+***
+
+* ### Herramientas
+
 
 // EN CONSTRUCCIÓN \\\
