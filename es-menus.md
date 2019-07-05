@@ -4,6 +4,8 @@
 
 ![Menús Olive Vídeo Editor](https://olivevideoeditor639es.files.wordpress.com/2019/07/olive_menus_01.png)
 
+[Archivo](https://github.com/olive-editor/olive/wiki/es-menus#archivo) | [Editar](https://github.com/olive-editor/olive/wiki/es-menus#editar) | [Ver](https://github.com/olive-editor/olive/wiki/es-menus#ver) | [Reproducción](https://github.com/olive-editor/olive/wiki/es-menus#reproducción) | [Ventana](https://github.com/olive-editor/olive/wiki/es-menus#ventana) | [Herramientas](https://github.com/olive-editor/olive/wiki/es-menus#herramientas) | [Ayuda](https://github.com/olive-editor/olive/wiki/es-menus#ayuda)
+
 _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
 * ### **Archivo:**
