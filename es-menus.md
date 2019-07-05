@@ -115,7 +115,7 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
         ***
 
-    * **Área segura para Títulos y Acción:** La opciones está en un desplegable y son:
+    * **Área segura para Títulos y Acción:** La opciones están en un desplegable y son:
         * **Apagado**
         * **Por defecto**
         * **4:3**
