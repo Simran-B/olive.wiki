@@ -12,11 +12,11 @@ En la siguiente imagen he numerado los espacios y a continuación explico su com
 
 
 1. Barra de menús
-2. Carpeta de proyecto: Espacio donde abrimos los archivos del proyecto y creamos las secuencias del mismo.
+2. Carpeta de proyecto: Espacio donde abrimos los archivos del proyecto y tenemos las secuencias del mismo.
 3. Espacio que de manera predeterminada viene con dos pestañas:
     * Pestaña del visor de medios, _desde esta pestaña podemos visualizar los clips que tenemos en la carpeta de proyecto y elegir los fragmentos que deseamos insertar en nuestro montaje._
     * Pestaña donde se muestran y se insertan los efectos y transiciones de los clips seleccionados, _los parámetros se muestran a la izquierda y a la derecha de éste tenemos el espacio donde visualizamos los fotogramas clave._
 4. Espacio del visor de Secuencias: Este es el monitor donde visualizamos la secuencia que estamos trabajando en la línea de tiempo.
-5. La línea de tiempo, el lienzo donde insertamos los clips y trabajamos la edición de nuestro proyecto. A la izquierda de este espacio tenemos los accesos a las herramientas de edición y a la derecha se muestran los indicadores del nivel de la señal de audio.
+5. La línea de tiempo, el lienzo donde insertamos los clips para crear las secuencias y trabajar la edición de nuestro proyecto. A la izquierda de este espacio tenemos los accesos a las herramientas de edición y a la derecha se muestran los indicadores del nivel de la señal de audio.
 
 [Índice de contenidos](https://github.com/olive-editor/olive/wiki/es) - [Siguiente página (Menús)](https://github.com/olive-editor/olive/wiki/es-menus)
