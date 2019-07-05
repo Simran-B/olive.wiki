@@ -19,4 +19,4 @@ En la siguiente imagen he numerado los espacios y a continuación explico su com
 4. Espacio del visor de Secuencias: Este es el monitor donde visualizamos la secuencia que estamos trabajando en la línea de tiempo.
 5. La línea de tiempo, el lienzo donde insertamos los clips para crear las secuencias y trabajar la edición de nuestro proyecto. A la izquierda de este espacio tenemos los accesos a las herramientas de edición y a la derecha se muestran los indicadores del nivel de la señal de audio.
 
-[Índice de contenidos](https://github.com/olive-editor/olive/wiki/es) - [Siguiente página (Menús)](https://github.com/olive-editor/olive/wiki/es-menus)
+[Índice de contenidos](https://github.com/olive-editor/olive/wiki/es) - [Siguiente: Menús](https://github.com/olive-editor/olive/wiki/es-menus)
