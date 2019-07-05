@@ -29,8 +29,7 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
     * **Exportar:** **`(Ctrl+M)`** Exporta nuestro proyecto con los parámetros que indiquemos en el asistente de exportación.
 
-    * **Cerrar la aplicación:** Cierra el editor Olive.
-
+    * **Cerrar la aplicación**
 ***
 
 * ### **Editar:**
@@ -67,10 +66,9 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
     * **Anidar selección en una secuencia:** Anidar en una secuencia es un modo muy útil de agrupar varios clips en un solo clip, que en este caso es una secuencia que podemos insertar en otra como si fuera un clip de video y en cualquier momento podemos abrir esta y editarla. Esta anidación se compone de los clips que tengamos seleccionados en el momento de usar este comando.
 
-    * **Extraer desde el punto de inicio del clip:** **`(Q)`** Si lo aplicamos en un espacio vacío borra el espacio vacío del lado izquierdo del cursor de reproducción. Esta función también elimina imágenes si el cursor está en un clip. Si lo aplicamos a un clip  lo que hace esta función es extraer el clip que es atravesado por el cursor de reproducción desde el inicio del mismo hasta la posición del cursor, desplazando éste hacia la izquierda junto con todo lo que tenga detrás (a su derecha). Si hay otros clips encima o debajo que choquen con el cursor de reproducción cuando se desplacen pueden alterar el resultado, por lo que en estos casos hay que observar bien el proceso, puesto que el resultado puede no ser el deseado.
+    * **Extraer desde el punto de inicio del clip:** **`(Q)`** La posición del cursor define el punto hasta donde se extraerá. Si lo aplicamos en un espacio vacío borra el espacio vacío del lado izquierdo del cursor de reproducción. Si lo aplicamos a un clip  lo que hace esta función es extraer el clip que es atravesado por el cursor de reproducción desde el inicio del mismo hasta la posición del cursor, desplazando éste hacia la izquierda junto con todo lo que tenga detrás (a su derecha). Si hay otros clips encima o debajo que choquen con el cursor de reproducción cuando se desplacen pueden alterar el resultado, por lo que en estos casos hay que observar bien el proceso, puesto que el resultado puede no ser el deseado.
 
-    * **Extraer desde el punto final del clip:** **`(W)`** 
-Si lo aplicamos a un espacio vacío borra el espacio vacío del lado derecho del cursor de reproducción. Esta función también elimina imágenes si el cursor está en un clip. Si lo aplicamos a un clip funciona exactamente igual que el anterior, pero extrae desde el final del clip a la posición del cursor de reproducción, desplazando todo lo que tenga a su derecha el fragmento extraído. Al igual que el anterior si hay clips encima o debajo sobre el fragmento que va ser extraído el resultado puede no ser el deseado.
+    * **Extraer desde el punto final del clip:** **`(W)`** La posición del cursor define el punto desde donde se extraerá. Si lo aplicamos a un espacio vacío borra el espacio vacío del lado derecho del cursor de reproducción. Si lo aplicamos a un clip funciona exactamente igual que el anterior, pero extrae desde la posición del cursor de reproducción hasta el final del clip, desplazando todo lo que tenga a su derecha el fragmento extraído. Al igual que el anterior si hay clips encima o debajo sobre el fragmento que va ser extraído el resultado puede no ser el deseado.
 
     * **Eliminar desde el punto de inicio del clip:**  **`(Ctrl+Alt+Q)`** Esta función lo que hace es eliminar desde el inicio del clip hasta la posición del cursor de reproducción sin mover nada. En pistas superpuestas el resultado puede variar.
 
