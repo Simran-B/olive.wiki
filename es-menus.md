@@ -60,7 +60,7 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
     * **Añadir Transición Predeterminada:** **`(Ctrl+Máy+D)`**
 
-    * **Unir/Separar clips seleccionados:** **`(Ctrl+L)`**
+    * **Unir/Separar clips seleccionados:** **`(Ctrl+L)`** Esta opción nos permite separar el audio del clip de vídeo para poderlos editar por separado. También nos sirve para unir clips y crear grupos que se editarán juntos.
 
     * **Habilitar/Deshabilitar clips seleccionados:** **`(Máy+E)`**
 
@@ -73,6 +73,10 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
     * **Eliminar desde el punto de inicio del clip:**  **`(Ctrl+Alt+Q)`** Esta función lo que hace es eliminar desde el inicio del clip hasta la posición del cursor de reproducción sin mover nada. En pistas superpuestas el resultado puede variar.
 
     *  **Eliminar desde el punto final del clip:** **`(Ctrl+Alt+W)`** Hace exactamente lo mismo que el anterior pero eliminando desde el final del clip hasta la posición de cursor de reproducción sin mover nada. Atención en fragmentos de pistas apiladas, el resultado puede variar y no ser el deseado.
+
+        ***
+
+     _Los siguientes parámetros afectan a la línea de zona de edición, ésta se explica en el apartado de Línea de tiempo_
 
     *  **Establecer punto de entrada:** **`(I)`** Establece el punto de inicio de la zona de edición de la línea de tiempo.
 
@@ -87,6 +91,8 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
     *  **Eliminar lo comprendido entre los puntos de Entrada/Salida:** **`(;)`** En teclado en español este acceso de teclado es **`(Máy+,)`** Este comando elimina lo comprendido por la zona de edición dejando el hueco.
 
     *  **Extraer lo comprendido entre los puntos de Entrada/Salida:** **`(')`** En este caso se elimina lo abarcado por la línea de edición y todo lo que esté a la derecha de ésta se desplaza a la izquierda. Se elimina el hueco.
+
+        ***
 
     *  **Establecer/Editar Marcador** **`(M)`**
 
