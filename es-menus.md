@@ -74,9 +74,9 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
     *  **Eliminar desde el punto final del clip:** **`(Ctrl+Alt+W)`** Hace exactamente lo mismo que el anterior pero eliminando desde el final del clip hasta la posición de cursor de reproducción sin mover nada. Atención en fragmentos de pistas apiladas, el resultado puede variar y no ser el deseado.
 
-        ***
+        ---
 
-     _Los siguientes parámetros afectan a la línea de zona de edición, ésta se explica en el apartado de Línea de tiempo_
+    _Los siguientes parámetros afectan a la línea de zona de edición, ésta se explica en el apartado de Línea de tiempo_
 
     *  **Establecer punto de entrada:** **`(I)`** Establece el punto de inicio de la zona de edición de la línea de tiempo.
 
@@ -92,9 +92,9 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
     *  **Extraer lo comprendido entre los puntos de Entrada/Salida:** **`(')`** En este caso se elimina lo abarcado por la línea de edición y todo lo que esté a la derecha de ésta se desplaza a la izquierda. Se elimina el hueco.
 
-        ***
+        ---
 
-    *  **Establecer/Editar Marcador** **`(M)`**
+    * **Establecer/Editar Marcador:** **`(M)`**
 
 ***
 
@@ -117,6 +117,7 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
         ***
 
     _Los parámetros del siguiente bloque indican como se visualizarán los indicadores de tiempo_
+    
     * **Fotogramas**
 
     * **Descartar fotograma (Drop Frame)**
@@ -245,7 +246,7 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
         * Auto corta los clips seleccionados basándose en los silencios de la pista de audio.
         * Al invocar esta herramienta se abre un pequeño asistente desde el que podemos configurar el umbral y tiempo de ataque y liberación. Los valores que vienen por defecto funcionan bien para localizar los silencios en la pista de audio.
 		***
-        _Los tres parámetros siguientes indican el modo en que veremos la línea de tiempo durante la reproducción. Si ésta se desplazará o no y el modo en que lo hará_.
+    _Los tres parámetros siguientes indican el modo en que veremos la línea de tiempo durante la reproducción. Si ésta se desplazará o no y el modo en que lo hará_.
 
     * **Sin desplazamiento automático**
 
