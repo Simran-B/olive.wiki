@@ -1,6 +1,6 @@
 **Q: The viewer panel just shows black. Is this a bug?**
 
-Make sure your graphics drivers are installed and up-to-date. Olive's display is hardware accelerated by design and most (if not all) issues like this are caused by the computer have no (or sometimes outdated) graphics drivers.
+Make sure your graphics drivers are installed and up-to-date. Olive's display is hardware accelerated by design and most (if not all) issues like this are caused by the computer have no/outdated graphics drivers.
 
 **Q: Why does it take time for pull requests to be merged even when Travis CI has approved them?**
 
