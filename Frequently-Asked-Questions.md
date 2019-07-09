@@ -1,3 +1,7 @@
+**Q: The viewer panel just shows black. Is this a bug?**
+
+Make sure your graphics drivers are installed and up-to-date. Olive's display is hardware accelerated by design and most (if not all) issues like this are caused by the computer have no (or sometimes outdated) graphics drivers.
+
 **Q: Why does it take time for pull requests to be merged even when Travis CI has approved them?**
 
 A: Usually this is because code needs to be thoroughly vetted before it can be merged into Olive. Travis CI will only ensure that the software still compiles, it doesn't test whether the code does what it intends, whether it's good quality, or whether it inadvertently breaks a feature somewhere else. To ensure the pull request is good, the vetting process may take time before it gets merged. Be patient, and if you hear no response at all within a week, notify one of the package maintainers.
