@@ -46,7 +46,7 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
     * **Insertar (Pegar):** **`(Ctrl+Máy+V)`** Funciona exactamente igual que la herramienta de pegar, pegando desde la posición del cursor de reproducción, con la diferencia que pegando (insertando) de este modo todo el material que esté a la derecha del cursor de reproducción se desplazará la longitud que abarque lo pegado. Si pegamos sobre un clip éste se cortará en la posición del cursor de reproducción y se desplazara hacia la derecha sin sobrescribirse. Por lo que este modo de insertar no sustituye el material que pisa, sino que lo desplaza. Por lo que si insertamos en un espacio en blanco entre medias de clips los de la derecha se desplazarán.
 
-    * **Duplicar:** **`(Ctrl+D)`** Duplica lo seleccionado.
+    * **Duplicar:** **`(Ctrl+D)`** Duplica la secuencia seleccionada en la pestaña de Proyecto.
 
     * **Eliminar Selección (No elimina el hueco):** **`(Supr)`** Elimina lo seleccionado, sea un clip completo, varios, o parte de ellos mediante la selección libre, sin mover el resto, dejando el hueco de lo eliminado. Puesto en en Olive las selecciones pueden ser múltiples sin ser continuas, o sea que podemos tener varios clips seleccionados sin que sean contiguos, o incluso fragmentos de estos también sin que sean contiguos, con la tecla de suprimir se eliminará todo lo seleccionado dejando vacío lo que ocupaban estas o esta selección. En algunos teclados la tecla de suprimir viene marcada con el diminutivo "Del" de "Delete" (Suprimir en inglés).
 
