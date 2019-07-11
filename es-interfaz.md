@@ -11,7 +11,7 @@ En la siguiente imagen he numerado los espacios y a continuación explico su com
 ![Interfraz Olive Video Editor](https://olivevideoeditor639es.files.wordpress.com/2019/07/olive_interfaz_01.png)
 
 
-1. Barra de menús
+1. Barra de [menús](https://github.com/olive-editor/olive/wiki/es-menus)
 2. Carpeta de proyecto: Espacio donde abrimos los archivos del proyecto y tenemos las secuencias del mismo.
 3. Espacio que de manera predeterminada viene con dos pestañas:
     * Pestaña del visor de medios, _desde esta pestaña podemos visualizar los clips que tenemos en la carpeta de proyecto y elegir los fragmentos que deseamos insertar en nuestro montaje._
