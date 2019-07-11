@@ -265,4 +265,4 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
     * **Registro de Depuración**
     * **Acerca de...**
 
-[Índice de contenidos](https://github.com/olive-editor/olive/wiki/es) -  Anterior: [Interfaz de usuario](https://github.com/olive-editor/olive/wiki/es-interfaz) - Siguiente: // EN CONSTRUCCIÓN \\\
+[Índice de contenidos](https://github.com/olive-editor/olive/wiki/es) -  Anterior: [Interfaz de usuario](https://github.com/olive-editor/olive/wiki/es-interfaz) - Siguiente: [Ventana Proyecto](https://github.com/olive-editor/olive/wiki/es-proyecto)
