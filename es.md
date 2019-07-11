@@ -9,5 +9,6 @@
     * [Ventana](https://github.com/olive-editor/olive/wiki/es-menus#ventana)
     * [Herramientas](https://github.com/olive-editor/olive/wiki/es-menus#herramientas)
     * [Ayuda](https://github.com/olive-editor/olive/wiki/es-menus#ayuda)
+* [Ventana Proyecto](https://github.com/olive-editor/olive/wiki/es-proyecto)
 
 // En construcción... \\\
