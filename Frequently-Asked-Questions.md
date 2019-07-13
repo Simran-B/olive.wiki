@@ -4,7 +4,7 @@ Make sure your graphics drivers are installed and up-to-date. Olive's display is
 
 **Q: When I export, some (or all) of the audio clips are higher or lower pitched but other times they're fine, why is this?**
 
-This is a known bug with the old 0.1.x codebase. Approaches to fixing it were largely related to the upcoming node+cache rewrite, so expect it to be fixed soon. For 0.1.x users, this post details workarounds for this issue: https://github.com/olive-editor/olive/issues/735#issuecomment-484909414
+This is a known bug with the old 0.1.x codebase. Approaches to fixing it were largely related to the upcoming node+cache rewrite, so expect it to be fixed soon. For 0.1.x users, [this post details workarounds for this issue](https://github.com/olive-editor/olive/issues/735#issuecomment-484909414).
 
 **Q: Why does it take time for pull requests to be merged even when Travis CI has approved them?**
 
