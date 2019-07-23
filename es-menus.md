@@ -100,11 +100,11 @@ _Entre paréntesis indico las combinaciones rápidas de teclado por defecto._
 
 * ### Ver
 
-    * **Ampliar:** **`(=)`**
+    * **Ampliar:** **`(=)`** En el teclado español usar la combinación **`(Máy+0 del teclado alfanumérico)`**
 
     * **Reducir:** **`(-)`**
 
-    * **Aumentar la altura de la pista:** **`(Ctrl+=)`**
+    * **Aumentar la altura de la pista:** **`(Ctrl+=)`** En el teclado español es con **`(Ctrl+Máy+0 del teclado alfanumérico)`**
 
     * **Disminuir la altura de la pista:** **`(Ctrl+-)`**
 
