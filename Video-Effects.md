@@ -6,6 +6,9 @@ The majority of Olive's video effects are written in the GLSL shading language.
 Writing shaders is another way to contribute to Olive if you do not know C++ programming. Effects and their functionalities will change in the future.
 
 ### List of Video Effects
+
+> **NOTE**: Here are [sources of built-in GLSL effects](https://github.com/olive-editor/olive/tree/0.1.x/effects/shaders).
+
 - Blur
   - Box Blur
   - Directional Blur
