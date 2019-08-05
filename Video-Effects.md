@@ -1,9 +1,17 @@
 The majority of Olive's video effects are written in the GLSL shading language.
 
 - [GLSL Sandbox](https://glslsandbox.com) - GLSL Examples Gallery.
+- Find more [GLSL shaders examples on GitHub](https://github.com/search?o=desc&q=glsl+shaders&s=updated&type=Repositories)
+
+Writing shaders is another way to contribute to Olive if you do not know C++ programming.
+
 - [Shader Editor](https://f-droid.org/en/packages/de.markusfisch.android.shadereditor/) - Create and edit GLSL shaders on your *Android* phone or tablet.
 
-Writing shaders is another way to contribute to Olive if you do not know C++ programming. Effects and their functionalities will change in the future.
+> **NOTE**: Described effects are actual only for Olive `0.1.0` release:
+>
+> - https://github.com/olive-editor/olive/releases/tag/0.1.0
+>
+> Effects and their functionalities will change in the future!
 
 ### List of Video Effects
 
@@ -71,7 +79,11 @@ For adding to Olive effects files structure should look like:
         └ <effect_name>.xml
 ```
 
-Contents of `/COMMON/` is default for all custom GLSL effects":
+Path to `/<Olive_effects_folder>/` depend on your platform:
+
+- on *Linux*: `/usr/<account_name>/.local/share/olivevideoeditor.org/Olive/effects/`
+
+Contents of `/COMMON/` is default for all custom GLSL effects:
 
 - https://github.com/cgvirus/Olive-Editor-Community-Effects/tree/master/COMMON
 
