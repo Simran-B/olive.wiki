@@ -7,15 +7,7 @@ Writing shaders is another way to contribute to Olive if you do not know C++ pro
 
 - [Shader Editor](https://f-droid.org/en/packages/de.markusfisch.android.shadereditor/) - Create and edit GLSL shaders on your *Android* phone or tablet.
 
-> **NOTE**: Described effects are actual only for Olive `0.1.0` release:
->
-> - https://github.com/olive-editor/olive/releases/tag/0.1.0
->
-> Effects and their functionalities will change in the future!
-
 ### List of Video Effects
-
-> **NOTE**: Here are [sources of built-in GLSL effects](https://github.com/olive-editor/olive/tree/0.1.x/effects/shaders).
 
 - Blur
   - Box Blur
@@ -56,6 +48,17 @@ Writing shaders is another way to contribute to Olive if you do not know C++ pro
   - Toonify
   - Vignette
   - Volumetric Light
+
+
+> **NOTE**: Described effects are actual only for Olive `0.1.0` release:
+>
+> - https://github.com/olive-editor/olive/releases/tag/0.1.0
+>
+> Here are sources of built-in GLSL effects:
+>
+> - https://github.com/olive-editor/olive/tree/0.1.x/effects/shaders
+> 
+> Effects and their functionalities will change in the future!
 
 ### How to Add Custom GLSL Effects
 
