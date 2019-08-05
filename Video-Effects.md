@@ -54,6 +54,27 @@ Writing shaders is another way to contribute to Olive if you do not know C++ pro
 1. [![Add Effects to the Olive Video Editor, Part 1](https://i.ytimg.com/vi/RFHHfSu7xqQ/hqdefault.jpg)](https://www.youtube.com/watch?v=RFHHfSu7xqQ)
 2. [![Add Effects to the Olive Video Editor, Part 2](https://i.ytimg.com/vi/fVZJQG-NR-o/hqdefault.jpg)](https://www.youtube.com/watch?v=fVZJQG-NR-o)
 
+GLSL video effect for Olive consist of few files:
+
+1. `<effect_name>.frag` - GLSL shader file of video effect;
+2. `<effect_name>.xml` - video effect configuration file.
+
+For adding to Olive effects files structure should look like:
+
+```
+../<Olive_effects_folder>/
+    ├ /COMMON/
+    |   ├ common.frag
+    |   └ common.vert
+    └ /<effect_name>/
+        ├ <effect_name>.frag
+        └ <effect_name>.xml
+```
+
+Contents of `/COMMON/` is default for all custom GLSL effects":
+
+- https://github.com/cgvirus/Olive-Editor-Community-Effects/tree/master/COMMON
+
 ---
 
 **Community Effect Repositories**
