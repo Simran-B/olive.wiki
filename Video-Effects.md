@@ -9,6 +9,16 @@ Writing shaders is another way to contribute to Olive if you do not know C++ pro
 
 ### List of Video Effects
 
+> **NOTE**: Described effects are actual only for Olive `0.1.0` release:
+>
+> - https://github.com/olive-editor/olive/releases/tag/0.1.0
+>
+> Here are sources of built-in GLSL effects:
+>
+> - https://github.com/olive-editor/olive/tree/0.1.x/effects/shaders
+> 
+> Effects and their functionalities will change in the future!
+
 - Blur
   - Box Blur
   - Directional Blur
@@ -48,17 +58,6 @@ Writing shaders is another way to contribute to Olive if you do not know C++ pro
   - Toonify
   - Vignette
   - Volumetric Light
-
-
-> **NOTE**: Described effects are actual only for Olive `0.1.0` release:
->
-> - https://github.com/olive-editor/olive/releases/tag/0.1.0
->
-> Here are sources of built-in GLSL effects:
->
-> - https://github.com/olive-editor/olive/tree/0.1.x/effects/shaders
-> 
-> Effects and their functionalities will change in the future!
 
 ### How to Add Custom GLSL Video Effects
 
