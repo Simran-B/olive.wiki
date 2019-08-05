@@ -82,9 +82,28 @@ For adding to Olive effects files structure should look like:
         └ <effect_name>.xml
 ```
 
+It's possible group effects in some sub-folder; then structure would look like:
+
+```
+../<Olive_effects_folder>/
+    └ /<effects_group>/
+        ├ /COMMON/
+        |   ├ common.frag
+        |   └ common.vert
+        ├ /<effect1_name>/
+        |   ├ <effect1_name>.frag
+        |   └ <effect1_name>.xml
+        └ /<effect2_name>/
+            ├ <effect2_name>.frag
+            └ <effect2_name>.xml
+```
+
 Path to `/<Olive_effects_folder>/` depend on your platform:
 
-- on *Linux*: `/usr/<account_name>/.local/share/olivevideoeditor.org/Olive/effects/`
+- For *Linux*: `~/.local/share/olivevideoeditor.org/Olive/effects/`
+- For *Windows* and *Mac*:
+  1. Open the `Olive-Editor` installation/portable directory;
+  2. There is a folder named `effects`.
 
 Contents of `/COMMON/` is default for all custom GLSL effects:
 
