@@ -110,7 +110,7 @@ Contents of `/COMMON/` is default for all custom GLSL effects:
 
 ---
 
-**Community Effect Repositories**
+**Community Effects Repositories**
 
 - [_cgvirus'_ Olive Community Effects](https://github.com/cgvirus/Olive-Editor-Community-Effects)
 - [_sweet-af's_ Artwo Effects](https://github.com/sweet-af/Olive-Editor-Artwo-Effects)
