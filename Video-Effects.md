@@ -48,8 +48,8 @@ Writing shaders is another way to contribute to Olive if you do not know C++ pro
 
 ### How To Add Custom GLSL Effects
 
-1. [![Add Effects to the Olive Video Editor, Part 1](https://i.ytimg/vi/RFHHfSu7xqQ/hqdefault.jpg)](https://www.youtube.com/watch?v=RFHHfSu7xqQ)
-2. [![Add Effects to the Olive Video Editor, Part 2](https://i.ytimg/vi/fVZJQG-NR-o/hqdefault.jpg)](https://www.youtube.com/watch?v=fVZJQG-NR-o)
+1. [![Add Effects to the Olive Video Editor, Part 1](https://i.ytimg.com/vi/RFHHfSu7xqQ/hqdefault.jpg)](https://www.youtube.com/watch?v=RFHHfSu7xqQ)
+2. [![Add Effects to the Olive Video Editor, Part 2](https://i.ytimg.com/vi/fVZJQG-NR-o/hqdefault.jpg)](https://www.youtube.com/watch?v=fVZJQG-NR-o)
 
 ---
 
