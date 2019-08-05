@@ -72,7 +72,7 @@ GLSL video effect for Olive consist of few files:
 For adding to Olive effects files structure should look like:
 
 ```
-../<Olive_effects_folder>/
+../effects/
     ├ /COMMON/
     |   ├ common.frag
     |   └ common.vert
@@ -84,7 +84,7 @@ For adding to Olive effects files structure should look like:
 It's possible group effects in some sub-folder; then structure would look like:
 
 ```
-../<Olive_effects_folder>/
+../effects/
     └ /<effects_group>/
         ├ /COMMON/
         |   ├ common.frag
@@ -97,7 +97,7 @@ It's possible group effects in some sub-folder; then structure would look like:
             └ <effect2_name>.xml
 ```
 
-Path to `/<Olive_effects_folder>/` depend on your platform:
+Path to `/effects/` folder depend on your platform:
 
 - For *Linux*: `~/.local/share/olivevideoeditor.org/Olive/effects/`
 - For *Windows* and *Mac*:
