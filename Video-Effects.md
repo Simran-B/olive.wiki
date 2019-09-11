@@ -63,7 +63,7 @@ Writing shaders is another way to contribute to Olive if you do not know C++ pro
 
 - *Add Effects to the Olive Video Editor*, Part 1
   [![Add Effects to the Olive Video Editor, Part 1](https://i.ytimg.com/vi/RFHHfSu7xqQ/hqdefault.jpg)](https://www.youtube.com/watch?v=RFHHfSu7xqQ)
-- *Add Effects to the Olive Video Editor*, Part 1
+- *Add Effects to the Olive Video Editor*, Part 2
   [![Add Effects to the Olive Video Editor, Part 2](https://i.ytimg.com/vi/fVZJQG-NR-o/hqdefault.jpg)](https://www.youtube.com/watch?v=fVZJQG-NR-o)
 
 GLSL video effect for Olive consist of few files:
