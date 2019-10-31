@@ -10,8 +10,6 @@ For the time being, the following details workarounds for this issue:
 
 ![](https://i.imgur.com/otcNhoE.png)
 
-For 0.1.x users, [this post details workarounds for this issue](https://github.com/olive-editor/olive/issues/735#issuecomment-484909414).
-
 **Q: Why does it take time for pull requests to be merged even when Travis CI has approved them?**
 
 A: Usually this is because code needs to be thoroughly vetted before it can be merged into Olive. Travis CI will only ensure that the software still compiles, it doesn't test whether the code does what it intends, whether it's good quality, or whether it inadvertently breaks a feature somewhere else. To ensure the pull request is good, the vetting process may take time before it gets merged. Be patient, and if you hear no response at all within a week, notify one of the package maintainers.
