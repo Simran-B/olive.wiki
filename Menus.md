@@ -2,89 +2,95 @@ This page covers the Olive's controls and their `hotkey`.
 
 ### File Menu
 
-**New**
+- **New Project** `Ctrl+N`
 
-Multipurpose function. Add a new project, sequence, or folder.
+- **New Sequence** `Ctrl+Shift+N`
 
-**Open Project** `Ctrl+O`
+- **Open Project** `Ctrl+O`
 
-**Open Recent**
+- **Open Recent** - Opens a recent project
 
-Opens a recent project.
+- **Save Project** `Ctrl+S`
 
-**Save Project** `Ctrl+S`
+- **Save Project As** `Ctrl+Shift+S`
 
-**Save Project As** `Ctrl+Shift+S`
+- **Save All Projects**
 
-**Import** `Ctrl+I`
+- **Import** `Ctrl+I`
 
-**Export** `Ctrl+M`
+- **Export** `Ctrl+M`
+
+- **Project Properties** - This stores the users' OpenColorIO configuration and input color-space
+
+- **Close**, **Close All Projects**, and **Close All Projects Except**
+
+- **Exit** `Ctrl+Q`
 
 ***
 
 ### Edit Menu
 
-**Undo** `Ctrl+Z`
+- **Undo** `Ctrl+Z`
 
-**Add Default Transition** `Ctrl+Shift+D`
+- **Redo** `Ctrl+Shift+Z`
 
-Adds a linear fade-in effect into the beginning of the strip.
+- **Cut** `Ctrl+X`
 
-**Link/Unlink** `Ctrl+L`
+- **Copy** `Ctrl+C`
 
-Links or unlinks multiple selected strips together or detaches audio from the video source.
+- **Paste** `Ctrl+V`
 
-**Enable/Disable** `Shift+E`
+- **Paste Insert** `Ctrl+Shift+V`
 
-Mutes/hides selected strip(s). 
+- **Duplicate** `Ctrl+D`
 
-**Nest**
+- **Delete** `Del`
 
-Wraps multiple selected strips into a single sequence. This function is for organization or compounding effects.
+- **Ripple Delete** `Shift+Del` - Deletes empty space between strips
 
-**Ripple to In Point** `Q`
+- **Split** `Ctrl+K`
 
-Deletes empty space on the _left_ side of the scrubber. This function also deletes footage if the scrubber is on a strip.
+- **Select All** `Ctrl+A`
 
-**Ripple to Out Point** `W`
+- **Deselect All** `Ctrl+Shift+A`
 
-Deletes empty space on the _right_ side of the scrubber. This function also deletes footage if the scrubber is on a strip.
+- **Add Default Transition** `Ctrl+Shift+D` - Adds a linear fade-in effect into the beginning of the strip.
 
-**Edit to In Point** `Ctrl+Alt+Q`
+- **Link/Unlink** `Ctrl+L` - Links or unlinks multiple selected strips together or detaches audio from the video source.
 
-Deletes footage on the _left_ side of the scrubber, but does delete the remaining empty space.
+- **Enable/Disable** `Shift+E` - Mutes/hides selected strip(s).
 
-**Edit to Out Point** `Ctrl+Alt+W`
+- **Nest** - Wraps multiple selected strips into a single strip.
 
-Deletes footage on the _right_ side of the scrubber, but does delete the remaining empty space.
+- **Insert** `,`
 
-**Set In Point** `I`
+- **Overwrite** `.`
 
-Sets the starting point in the timeline. Useful for rendering certain segments of a project.
+- **Ripple to In Point** `Q` - Deletes empty space on the _left_ side of the scrubber. This function also deletes footage if the scrubber is on a strip.
 
-**Set Out Point** `O`
+- **Ripple to Out Point** `W` - Deletes empty space on the _right_ side of the scrubber. This function also deletes footage if the scrubber is on a strip.
 
-Sets the end point in the timeline. Useful for rendering certain segments of a project.
+- **Edit to In Point** `Ctrl+Alt+Q` - Deletes footage on the _left_ side of the scrubber, but does delete the remaining empty space.
 
-**Enable/Disable In/Out Point**
+- **Edit to Out Point** `Ctrl+Alt+W` - Deletes footage on the _right_ side of the scrubber, but does delete the remaining empty space.
 
-Determines whether In/Out points will be used for rendering or editing or not.
+- **Set In Point** `I` - Sets the starting point in the timeline. Useful for rendering certain segments of a project.
 
-**Reset In Point**
+- **Set Out Point** `O` - Sets the end point in the timeline. Useful for rendering certain segments of a project.
 
-**Reset Out Point**
+- **Enable/Disable In/Out Point** - Determines whether In/Out points will be used for rendering or editing or not.
 
-**Delete In/Out Point** `G`
+- **Reset In Point**
 
-**Delete In/Out Point** `;`
+- **Reset Out Point**
 
-**Ripple Delete In/Out Point** `'`
+- **Delete In/Out Point** `G`
 
-Ripple deletes whatever content that is between the in/out points, regarless of the strips' vertical locations.
+- **Delete In/Out Point** `;`
 
-**Set/Edit Marker** `M`
+- **Ripple Delete In/Out Point** `'` - Ripple deletes whatever content that is between the in/out points, regarless of the strips' vertical locations.
 
-Sets a marker in a specific time in the timeline.  To set a clip-specific marker, select the strip(s) first then press `M`.
+- **Set/Edit Marker** `M` - Sets a marker in a specific time in the timeline.
 
 ***
 
@@ -92,42 +98,21 @@ Sets a marker in a specific time in the timeline.  To set a clip-specific marker
 
 The view menu allows the configuration on drawing wave-forms, time, and safe-areas.
 
-**Zoom In** `=`
+- **Zoom In** `=`
 
-**Zoom Out** `-`
+- **Zoom Out** `-`
 
-**Increase Track Height** `Ctrl+=`
+- **Increase Track Height** `Ctrl+=`
 
-**Decrease Track Height** `Ctrl+-`
+- **Decrease Track Height** `Ctrl+-`
 
-**Toggle Show All**
+- **Toggle Show All** `\` - When enabled, zooms out to show the entire project. Any zoom or movement disables this option.
 
-When enabled, zooms out to show the entire project. Any zoom or movement disables this option.
+- **Time Display Settings** - Selects Frames, Drop Frame, Non-Drop Frame, or Milliseconds
 
-**Rectified Wave-forms**
+- **Full Screen** `F11` - Exit with `esc`
 
-When enabled, centers the audio wave-forms into the center.
-
-**Time Display Settings**
-
-- Frames
-- Drop Frame
-- Non-Drop Frame
-- Milliseconds
-
-**Tile/Action Safe Area**
-
-Toggle the display of a [safe area](https://en.wikipedia.org/wiki/Safe_area_(television)) on the preview window. The following are available
-
-- Off (default)
-- Default
-- 4:3
-- 16:9
-- Custom
-
-**Full Screen** `F11`
-
-**Full Screen Viewer**
+- **Full Screen Viewer**
 
 ***
 
@@ -135,77 +120,74 @@ Toggle the display of a [safe area](https://en.wikipedia.org/wiki/Safe_area_(tel
 
 Controls playback speed and enabling/disabling playback loop.
 
-**Go to Start** `Home`
+- **Go to Start** `Home`
 
-**Previous Frame** `Left`
+- **Previous Frame** `Left`
 
-**Play/Pause** `Space`
+- **Play/Pause** `Space`
 
-**Play In to Out** `Shift+Space`
+- **Play In to Out** `Shift+Space` - Only play a portion of the video selected by the In and Out function.
 
-Only play a portion of the video selected by the In and Out function.
+- **Next Frame** `Right`
 
-**Next Frame** `Right`
+- **Go to End** `End`
 
-**Go to End** `End`
+- **Go to Previous Cut** `Up`
 
-**Go to Previous Cut** `Up`
+- **Go to Next Cut** `Down`
 
-**Go to Next Cut** `Down`
+- **Go to In-Point** `Shift+I`
 
-**Go to In-Point** `Shift+I`
+- **Go to Out-Point** `Shift+O`
 
-**Go to Out-Point** `Shift+O`
+- **Shuttle Left** `J`
 
-**Decrease Speed** `J`
+- **Shuttle Stop** `K`
 
-**Pause** `K`
+- **Shuttle Right** `L`
 
-**Increase Speed** `L`
-
-**Loop**
+- **Loop**
 
 ***
 
 ### Window Menu
 
-Display or hide the following windows:
-
-- Project
-- Effect Controls
-- Timeline
-- Graph Editor
-- Media Viewer
+**Display or hide the following windows**
+- Footage Viewer
+- Parameter Editor
+- Node Editor
 - Sequence Viewer
+- Project
+- Tools
+- Task Manager
+- Curve Editor
+- Timeline
+- Audio Monitor
 
-**Maximize Panel** ``` ` ```
-
-**Reset to Default Layout**
+**Options**
+- **Maximize Panel** ``` ` ```
+- **Lock Panels**
+- **Reset to Default Layout**
 
 ***
 
 ### Tools Menu
 
-The tools menu also handles timeline tools and Olive's preference. The tools menu also configures/does the following..
-- [Toggle] Enable Snapping
-- Auto-Cut Silence
-- No Auto-Scroll
-- Page Auto-Scroll
-- Smooth Auto-Scroll
-- Preferences `Ctrl+.`
-
+The tools menu also handles timeline tools and Olive's preference.
+- **Pointer Tool** `V`
+- **Edit Tool** `X`
+- **Ripple Tool** `B`
+- **Rolling Tool** `N`
+- **Razor Tool** `C`
+- **Slip Tool** `Y`
+- **Slide Tool** `U`
+- **Hand Tool** `H`
+- **Zoom Tool** `Z`
+- **Transition Tool** `T`
+- **Enable Snapping** `S`
+- **Preferences** `Ctrl+,`
 ***
 
 ### Help Menu
-
-**Action Search** `/`
-
-Search any action to use on your project.
-
-**Debug Log**
-
-Shows the log of Olive's and your activity.
-
-**About...**
-
-Shows Olive's website and license.
+- **Action Search** `/` - Search any action to use on your project.
+- **About...** - Shows Olive's website and license.
