@@ -4,7 +4,7 @@
 # Guides/Info
 * Navigation
   * [Menus](Menus)
-  * [Windows](Windows)
+  * [Preferences](Preferences)
 * [Overview Guide](Overview-Guide)
 * Effects
   * [Audio](Audio-Effects)
