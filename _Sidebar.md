@@ -5,7 +5,7 @@
 * Navigation
   * [Menus](Menus)
   * [Preferences](Preferences)
-* [Overview Guide [WIP]](Overview-Guide [WIP])
+* [Overview Guide [WIP]](Overview-Guide)
 * [Nodes](Nodes)
 * Advanced/Debugging
   * Cross-Platform
