@@ -1,5 +1,4 @@
-### NOTE: For now, Olive does not have a modular way of adding written shader effects.
-### Current Olive compiles the shaders alongside the application.
+### Right now, Olive does not have a modular way of adding custom shader effects without compiling.
 
 ---
 
