@@ -18,7 +18,7 @@
   * [Architectural DAG Design](Architectural-DAG-Design-WIP)
   * [Design Ideas](Design-Ideas)
   * [Overview Guide](Overview-Guide)
-  * [Shader Syntax](Shader Syntax)
+  * [Shader Syntax](Shader-Syntax)
 ***
 ### Other languages
 
