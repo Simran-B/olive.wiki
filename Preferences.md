@@ -4,7 +4,7 @@ Here are the preferences you will find in Olive
 - **Language**
 - **Auto-Scroll Method** - None, Page Scrolling, or Smooth Scrolling
 - **Rectified Waveforms** - If enabled, waveforms clamp from the bottom
-- **Default Still Image Length** - 2.0
+- **Default Still Image Length** - Default value is 2.0
 - **Default Sequence Settings**
   - Width
   - Height
