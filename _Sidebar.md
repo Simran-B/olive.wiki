@@ -18,7 +18,6 @@
   * [Glossary](Glossary-WIP)
   * [Architectural DAG Design](Architectural-DAG-Design-WIP)
   * [Design Ideas](Design-Ideas)
-  * [Shader Syntax](Shader Syntax)
 ***
 ### Other languages
 
