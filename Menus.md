@@ -1,4 +1,4 @@
-This page covers the Olive's controls and their `hotkey`.
+This page lists Olive's Menus and their default `hotkey`.
 
 ### File Menu
 
