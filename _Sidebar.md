@@ -4,7 +4,6 @@
 # Guides/Info
 * Navigation
   * [Menus](Menus)
-  * [Timeline](Timeline)
   * [Windows](Windows)
 * [Overview Guide](Overview-Guide)
 * Effects
