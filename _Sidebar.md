@@ -6,7 +6,7 @@
   * [Menus](Menus)
   * [Preferences](Preferences)
 * [Nodes](Nodes)
-* Advanced/Debugging
+* Advanced/Debug
   * Cross-Platform
     * [About The Project File](About-The-Project-File)
     * [Creating Translations](Translations)
