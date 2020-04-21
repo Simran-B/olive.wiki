@@ -7,7 +7,7 @@
   * [Preferences](Preferences)
 * [Overview Guide](Overview-Guide)
 * [Nodes](Nodes)
-* Debugging
+* Advanced/Debugging
   * Cross-Platform
     * [About The Project File](About-The-Project-File)
     * [Creating Translations](Translations)
@@ -18,6 +18,7 @@
   * [Glossary](Glossary-WIP)
   * [Architectural DAG Design](Architectural-DAG-Design-WIP)
   * [Design Ideas](Design-Ideas)
+  * [Shader Syntax](Shader Syntax)
 ***
 ### Other languages
 
