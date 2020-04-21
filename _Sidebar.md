@@ -6,9 +6,7 @@
   * [Menus](Menus)
   * [Preferences](Preferences)
 * [Overview Guide](Overview-Guide)
-* Effects
-  * [Audio](Audio-Effects)
-  * [Video](Video-Effects)
+* [Nodes](Nodes)
 * Debugging
   * Cross-Platform
     * [About The Project File](About-The-Project-File)
