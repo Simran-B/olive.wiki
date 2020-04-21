@@ -5,7 +5,6 @@
 * Navigation
   * [Menus](Menus)
   * [Preferences](Preferences)
-* [Overview Guide [WIP]](Overview-Guide)
 * [Nodes](Nodes)
 * Advanced/Debugging
   * Cross-Platform
@@ -18,6 +17,8 @@
   * [Glossary](Glossary-WIP)
   * [Architectural DAG Design](Architectural-DAG-Design-WIP)
   * [Design Ideas](Design-Ideas)
+  * [Overview Guide](Overview-Guide)
+  * [Shader Syntax](Shader Syntax)
 ***
 ### Other languages
 
