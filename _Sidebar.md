@@ -9,7 +9,7 @@
 * Effects
   * [Audio](Audio-Effects)
   * [Video](Video-Effects)
-* Advanced/Debugging
+* Debugging
   * Cross-Platform
     * [About The Project File](About-The-Project-File)
     * [Creating Translations](Translations)
