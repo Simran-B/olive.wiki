@@ -1,0 +1,1 @@
+This page is for people who want to write (or modify) effects for Olive
