@@ -13,7 +13,7 @@ For support questions:
 For contributors:
 * Localization: [Creating Translations](Translations)
 * Testing and reporting issues: [How to get output logs](https://github.com/olive-editor/olive/wiki/How-to-get-output-logs-if-the-program-crashes-and-use-GDB-LLDB-for-more-detailed-logs)
-* Contributing code: [Code Documentation](http://olivevideoeditor.org/doxygen/)
+* Contributing code: [Code Documentation](https://olivevideoeditor.org/doxygen/)
 
 ---
 
