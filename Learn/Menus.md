@@ -1,6 +1,8 @@
+# Menus and Hotkeys
+
 This page lists Olive's Menus and their default `hotkey`.
 
-### File Menu
+## File Menu
 
  Parameter              | Default Keybind | Description 
  ---------------------- | --------------- | -----------
@@ -11,17 +13,15 @@ This page lists Olive's Menus and their default `hotkey`.
  **Save Project**       | `Ctrl+S`
  **Save Project As**    | `Ctrl+Shift+S`
  **Save All Projects**
- **Import**             | `Ctrl+I`        
- **Export**             | `Ctrl+M`        
+ **Import**             | `Ctrl+I`
+ **Export**             | `Ctrl+M`
  **Project Properties** |                 | Stores the users' OpenColorIO configuration and input color-space
  **Close**
  **Close All Projects**
  **Close All Projects Except**
  **Exit**               | `Ctrl+Q`
 
-***
-
-### Edit Menu
+## Edit Menu
 
  Parameter                  | Default Keybind | Description 
  -------------------------- | --------------- | -----------
@@ -52,14 +52,12 @@ This page lists Olive's Menus and their default `hotkey`.
  **Enable/Disable In/Out Point** |            | Determines whether In/Out points will be used for rendering or editing or not.
  **Reset In Point**
  **Reset Out Point**
- **Delete In/Out Point** | `G`
- **Delete In/Out Point** | `;`
- **Ripple Delete In/Out Point** | `'` | Ripple deletes whatever content that is between the in/out points, regarless of the strips' vertical locations.
- **Set/Edit Marker** | `M` | Sets a marker in a specific time in the timeline.
+ **Delete In/Out Point**    | `G`
+ **Delete In/Out Point**    | `;`
+ **Ripple Delete In/Out Point** | `'`         | Ripple deletes whatever content that is between the in/out points, regardless of the strips' vertical locations.
+ **Set/Edit Marker**        | `M`             | Sets a marker in a specific time in the timeline.
 
-***
-
-### View Menu
+## View Menu
 
 The view menu allows the configuration on drawing wave-forms, time, and safe-areas.
 
@@ -69,39 +67,36 @@ The view menu allows the configuration on drawing wave-forms, time, and safe-are
  **Zoom Out**              | `-`
  **Increase Track Height** | `Ctrl+=`
  **Decrease Track Height** | `Ctrl+-`
- **Toggle Show All**       | `\`              | When enabled, zooms out to show the entire project. Any zoom or movement disables this option.
- **Time Display Settings** |                  | Selects Frames, Drop Frame, Non-Drop Frame, or Milliseconds
- **Full Screen**           | `F11`            | Exit with `esc`
+ **Toggle Show All**       | `\`             | When enabled, zooms out to show the entire project. Any zoom or movement disables this option.
+ **Time Display Settings** |                 | Selects Frames, Drop Frame, Non-Drop Frame, or Milliseconds
+ **Full Screen**           | `F11`           | Exit with `esc`
  **Full Screen Viewer**
 
-***
-
-### Playback Menu
+## Playback Menu
 
 Controls playback speed and enabling/disabling playback loop.
 
- Parameter                 | Default Keybind
- ------------------------- | ---------------
- **Go to Start** | `Home`
- **Previous Frame** | `Left`
- **Play/Pause** | `Space`
+ Parameter                  | Default Keybind
+ -------------------------- | ---------------
+ **Go to Start**            | `Home`
+ **Previous Frame**         | `Left`
+ **Play/Pause**             | `Space`
  **Play In to Out Portion** | `Shift+Space`
- **Next Frame** | `Right`
- **Go to End** | `End`
- **Go to Previous Cut** | `Up`
- **Go to Next Cut** | `Down`
- **Go to In-Point** | `Shift+I`
- **Go to Out-Point** | `Shift+O`
- **Shuttle Left** | `J`
- **Shuttle Stop** | `K`
- **Shuttle Right** | `L`
+ **Next Frame**             | `Right`
+ **Go to End**              | `End`
+ **Go to Previous Cut**     | `Up`
+ **Go to Next Cut**         | `Down`
+ **Go to In-Point**         | `Shift+I`
+ **Go to Out-Point**        | `Shift+O`
+ **Shuttle Left**           | `J`
+ **Shuttle Stop**           | `K`
+ **Shuttle Right**          | `L`
  **Loop**
 
-***
-
-### Window Menu
+## Window Menu
 
 **Display or hide the following windows**
+
 - Footage Viewer
 - Parameter Editor
 - Node Editor
@@ -114,32 +109,31 @@ Controls playback speed and enabling/disabling playback loop.
 - Audio Monitor
 
 **Options**
+
 - **Maximize Panel** ``` ` ```
 - **Lock Panels**
 - **Reset to Default Layout**
 
-***
-
-### Tools Menu
+## Tools Menu
 
 The tools menu also handles timeline tools and Olive's preference.
 
- Parameter                 | Default Keybind
- ------------------------- | ---------------
- **Pointer Tool** | `V`
- **Edit Tool** | `X`
- **Ripple Tool** | `B`
- **Rolling Tool** | `N`
- **Razor Tool** | `C`
- **Slip Tool** | `Y`
- **Slide Tool** | `U`
- **Hand Tool** | `H`
- **Zoom Tool** | `Z`
- **Transition Tool** | `T`
- **Enable Snapping** | `S`
- **Preferences** | `Ctrl+,`
-***
+Parameter                 | Default Keybind
+------------------------- | ---------------
+**Pointer Tool**          | `V`
+**Edit Tool**             | `X`
+**Ripple Tool**           | `B`
+**Rolling Tool**          | `N`
+**Razor Tool**            | `C`
+**Slip Tool**             | `Y`
+**Slide Tool**            | `U`
+**Hand Tool**             | `H`
+**Zoom Tool**             | `Z`
+**Transition Tool**       | `T`
+**Enable Snapping**       | `S`
+**Preferences**           | `Ctrl+,`
 
-### Help Menu
+## Help Menu
+
 - **Action Search** `/` - Search any action to use on your project.
 - **About...** - Shows Olive's website and license.

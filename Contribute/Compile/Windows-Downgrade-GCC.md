@@ -1,3 +1,7 @@
+# How to downgrade GCC 8.3 on Windows
+
+This guide describes how to downgrade GCC under Windows from version 8.3 to 8.2 in case of compile errors.
+
 **This is for Windows Users only for compiling Olive one Windows machines, be warned: This was done using MSYS - MinGW64 [64-Bit] Terminal for compiling, and the process for 32 bit may be different**
 
 ---

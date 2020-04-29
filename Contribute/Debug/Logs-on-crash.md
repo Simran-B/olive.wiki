@@ -1,14 +1,20 @@
-# How to find the basic debug log [ All platforms ]
+# How to obtain debug logs on crash
+
+## How to find the basic debug log [ All platforms ]
+
 Olive gives you access to a basic debug log through Help > Debug Log.
+
 ![How to find it](https://user-images.githubusercontent.com/7990860/53799724-d1e9bf00-3f19-11e9-9bd1-ba4861c93f9e.png)
 
 It logs:
+
 * The loading and unloading of imported media, plus any warnings the libraries used might issue (libPNG, ffmpeg, etc.)
 * How your graphics card driver handles Olive's effects.
 * How FFMpeg handles the export process - if it was able to find the encoder, if settings were valid...
 * Whenever Olive autosaves your project.
 
-# Advanced debug log [ Mac / Linux ]
+## Advanced debug log [ Mac / Linux ]
+
 In some cases, more detailed information is needed or the program crashes and so does the debug log.
 That's why, besides the Debug Log window, Olive outputs the log to the terminal, plus extra information, such as file sample rate, the decoder used, etc.
 
@@ -16,9 +22,10 @@ That's why, besides the Debug Log window, Olive outputs the log to the terminal,
 
 Olive will copy every debug message from debug log to the terminal window, plus additional details, so even if the program crashes, one can still copy the log, using `Ctrl+Shft+C` (Linux) or `Cmd+C` (Mac).
 
-# Backtracing a crash with GDB [ Windows / Linux / pre-Mojave macOS ]
+## Backtracing a crash with GDB [ Windows / Linux / pre-Mojave macOS ]
 
-***TODO*** Have someone test this on an actual Mac, even though Xcode ships with LLDB so that might be easier to do.  
+***TODO*** Have someone test this on an actual Mac, even though Xcode ships with LLDB so that might be easier to do.
+
 ***TODO*** Have someone confirm for me if MSYS2 utils are available on the default command prompt and if MSYS shell can run .EXEs from the filesystem.
 
 Using this method, it is possible for the developers to pinpoint the specific function that caused the crash. 
@@ -26,12 +33,14 @@ Using this method, it is possible for the developers to pinpoint the specific fu
 **WARNING** Most releases of Olive that can be easily downloaded, such as the AUR and the AppImage never had/have removed debug symbols. Put simply, doing this is pointless unless you [compile Olive yourself](https://olivevideoeditor.org/compile.php).
 
 First of all, you need GDB:
+
 * Ubuntu/LinuxMint: `sudo apt install gdb`
 * Arch Linux: `sudo pacman -S gdb`
 * macOS: [install Homebrew](https://brew.sh/) and run `brew install gdb` on a terminal.
 * Windows: [install MSYS2](https://www.msys2.org/) and run, on the MSYS shell, `pacman -S mingw-w64-x86_64-gdb`.
 
-1. Launch Olive through gdb using a terminal.
+Launch Olive through gdb using a terminal.
+
 ```
 [carlos@ArchCarlos ~]$ gdb Build/olive/olive-editor 
 GNU gdb (GDB) 8.2.1
@@ -52,13 +61,19 @@ Type "apropos word" to search for commands related to "word"...
 Reading symbols from Build/olive/olive-editor...done.
 (gdb)
 ```
-**NOTICE** that gdb will spend a few seconds looking for debug symbols:  
-`Reading symbols from <somewhere>/olive-editor...done.`  
-If instead you get this:  
-`Reading symbols from <somewhere>/olive-editor...(no debugging symbols found)...done.`  
+
+**NOTICE** that gdb will spend a few seconds looking for debug symbols:
+
+`Reading symbols from <somewhere>/olive-editor...done.`
+
+If instead you get this:
+
+`Reading symbols from <somewhere>/olive-editor...(no debugging symbols found)...done.`
+
 This means backtracing will be pointless, as no function names will be given.
 
 If you do have debugging symbols, type `run` + Enter to start logging.
+
 ```
 (gdb) run
 Starting program: /home/carlos/Build/olive/olive-editor 

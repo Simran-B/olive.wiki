@@ -2,7 +2,7 @@ Before reading, keep in mind that Olive is still in rapid development, therefore
 
 Also, this page itself still has a lot of things to be written, so watch this space.
 
-# About the OVE project file
+# About the OVE project file format
 
 This is a standard, XML v.1.0 file that represents a project file that can be written and read by the [Olive Video Editor](https://github.com/olive-editor/).
 
