@@ -23,5 +23,5 @@
 _internal:_
 
   * [Architectural DAG Design](Architecture-DAG)
-  * [Design Ideas](Ideas)
+  * [UI Ideas](UI-Ideas)
   * [Node Type Research](Node-Types)
