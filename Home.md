@@ -5,17 +5,17 @@ system. The wiki will contain new info once it is finalized, so stay tuned!
 
 # For Users
 
-* [Video Tutorials](Learn/Video-Tutorials)
-* [Frequently Asked Questions](Learn/FAQ)
-* [Menus](Learn/Menus)
-* [Preferences](Learn/Preferences)
-* [Nodes](Learn/Nodes)
-* [Themes](Learn/Themes)
-* [Glossary](Learn/Glossary)
+* [Video Tutorials](Video-Tutorials)
+* [Frequently Asked Questions](FAQ)
+* [Menus](Menus)
+* [Preferences](Preferences)
+* [Nodes](Nodes)
+* [Themes](Themes)
+* [Glossary](Glossary)
 
 _Other languages:_
 
-* [Spanish Introduction](Learn/es)
+* [Spanish Introduction](es)
   (Índice del Manual de Usuario en Español)
 
 ## Community
@@ -34,13 +34,13 @@ _unofficial:_
 # For Contributors
 
 * Testing and reporting issues:
-  * [How to obtain debug logs on crash](Contribute/Debug/Logs-on-crash)
+  * [How to obtain debug logs on crash](Logs-on-crash)
 * Localization:
-  * [Creating Translations](Contribute/Translations)
+  * [Creating Translations](Translations)
 * Compilation and contributing code:
-  * There are no up-to-date instructions on how to compile Olive at the moment.
+  * There are no up-to-date instructions on how to compile Olive at the moment
   * [Code Documentation (Doxygen)](https://olivevideoeditor.org/doxygen/)
-  * [How to downgrade GCC 8.3 on Windows](Contribute/Compile/Windows-Downgrade-GCC)
+  * [How to downgrade GCC 8.3 on Windows](Windows-Downgrade-GCC)
 * Reference:
-  * [Olive Project File Format (.ove)](Contribute/Reference/Project-File-Format)
-  * [Shader Syntax](Contribute/Reference/Shader-Syntax)
+  * [Olive Project File Format (.ove)](Project-File-Format)
+  * [Shader Syntax](Shader-Syntax)
