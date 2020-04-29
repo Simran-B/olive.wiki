@@ -2,7 +2,10 @@ Here are the preferences you will find in Olive
 
 ### General
 - **Language**
-- **Auto-Scroll Method** - None, Page Scrolling, or Smooth Scrolling
+- **Auto-Scroll Method**
+  - None
+  - Page Scrolling
+  - Smooth Scrolling
 - **Rectified Waveforms** - If enabled, waveforms clamp from the bottom
 - **Default Still Image Length** - Default value is 2.0
 - **Default Sequence Settings**
@@ -74,7 +77,9 @@ Here are the preferences you will find in Olive
 - **Output Device**
 - **Input Device**
 - **Sample Rate**
-- **Audio Recording** - Mono or Stereo
+- **Audio Recording**
+  - Mono
+  - Stereo
 
 ---
 
