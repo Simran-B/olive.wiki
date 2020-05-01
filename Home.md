@@ -34,13 +34,13 @@ _unofficial:_
 # For Contributors
 
 * Testing and reporting issues:
-  * [How to obtain debug logs on crash](Logs-on-crash)
+  * [How to obtain debug logs on crash](Debug-Logs-on-crash)
 * Localization:
   * [Creating Translations](Translations)
 * Compilation and contributing code:
   * There are no up-to-date instructions on how to compile Olive at the moment
   * [Code Documentation (Doxygen)](https://olivevideoeditor.org/doxygen/)
-  * [How to downgrade GCC 8.3 on Windows](Windows-Downgrade-GCC)
+  * [How to downgrade GCC 8.3 on Windows](Compile-Windows-Downgrade-GCC)
 * Reference:
-  * [Olive Project File Format (.ove)](Project-File-Format)
-  * [Shader Syntax](Shader-Syntax)
+  * [Olive Project File Format (.ove)](Reference-Project-File-Format)
+  * [Shader Syntax](Reference-Shader-Syntax)

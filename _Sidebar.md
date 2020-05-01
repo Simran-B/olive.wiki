@@ -13,15 +13,15 @@
 
 **For Contributors**
 
-  * [Obtain logs on crash](Logs-on-crash)
+  * [Obtain logs on crash](Debug-Logs-on-crash)
   * [Creating Translations](Translations)
   * [Code Documentation](https://olivevideoeditor.org/doxygen/)
-  * [Downgrade GCC 8.3 on Windows](Windows-Downgrade-GCC)
-  * [Olive Project File Format (.ove)](Project-File-Format)
-  * [Shader Syntax](Shader-Syntax)
+  * [Downgrade GCC 8.3 on Windows](Compile-Windows-Downgrade-GCC)
+  * [Olive Project File Format (.ove)](Reference-Project-File-Format)
+  * [Shader Syntax](Reference-Shader-Syntax)
 
 _internal:_
 
-  * [Architectural DAG Design](Architecture-DAG)
-  * [UI Ideas](UI-Ideas)
-  * [Node Type Research](Node-Types)
+  * [Architectural DAG Design](Design-Architecture-DAG)
+  * [UI Ideas](Design-UI-Ideas)
+  * [Node Type Research](Research-Node-Types)
