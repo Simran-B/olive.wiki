@@ -2,7 +2,7 @@
 
 ## Índice de contenidos
 
-* [Interfaz de usuario (introducción)](es-interfaz) 
+* [Interfaz de usuario (introducción)](es-interfaz)
 * [Menús](es-menus)
   * [Archivo](es-menus#archivo)
   * [Editar](es-menus#editar)
@@ -12,5 +12,3 @@
   * [Herramientas](es-menus#herramientas)
   * [Ayuda](es-menus#ayuda)
 * [Ventana Proyecto](es-proyecto)
-
-// En construcción... \\\
