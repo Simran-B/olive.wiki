@@ -1,27 +1,27 @@
-[Home](Home)
+[🎬 Home](Home)
 
 **For Users**
 
-  * [**Video Tutorials**](Video-Tutorials)
-  * [**Frequently Asked Questions**](FAQ)
-  * [Menus](Menus)
-  * [Preferences](Preferences)
-  * [Nodes](Nodes)
-  * [Themes](Themes)
-  * [Glossary](Glossary)
-  * [Spanish Introduction](es)
+* [**Video Tutorials**](Video-Tutorials)
+* [**Frequently Asked Questions**](FAQ)
+* [Menus](Menus)
+* [Preferences](Preferences)
+* [Nodes](Nodes)
+* [Themes](Themes)
+* [Glossary](Glossary)
+* [Spanish Introduction](es)
 
 **For Contributors**
 
-  * [Obtain logs on crash](Debug-Logs-on-crash)
-  * [Creating Translations](Translations)
-  * [Code Documentation](https://olivevideoeditor.org/doxygen/)
-  * [Downgrade GCC 8.3 on Windows](Compile-Windows-Downgrade-GCC)
-  * [Olive Project File Format (.ove)](Reference-Project-File-Format)
-  * [Shader Syntax](Reference-Shader-Syntax)
+* [Obtain logs on crash](Debug-Logs-on-crash)
+* [Creating Translations](Translations)
+* [Code Documentation](https://olivevideoeditor.org/doxygen/)
+* [Downgrade GCC 8.3 on Windows](Compile-Windows-Downgrade-GCC)
+* [Olive Project File Format (.ove)](Reference-Project-File-Format)
+* [Shader Syntax](Reference-Shader-Syntax)
 
 _internal:_
 
-  * [Architectural DAG Design](Design-Architecture-DAG)
-  * [UI Ideas](Design-UI-Ideas)
-  * [Node Type Research](Research-Node-Types)
+* [Architectural DAG Design](Design-Architecture-DAG)
+* [UI Ideas](Design-UI-Ideas)
+* [Node Type Research](Research-Node-Types)

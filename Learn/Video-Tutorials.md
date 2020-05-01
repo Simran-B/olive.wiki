@@ -10,20 +10,18 @@ Getting Started with Olive - Video Editing Tutorial for Beginners</a> (18:25)<p>
 <img src="https://img.youtube.com/vi/wvVIpzHot5I/mqdefault.jpg"><br>
 Keyframe Video Animations and Effects - Olive Tutorial</a> (6:30)<p>
 
-"Olive Video Editor in 10 Steps and Few Minutes" (_Luca CyberJabba_)
+***
 
+"Olive Video Editor in 10 Steps and Few Minutes" (_Luca CyberJabba_)<br>
 https://youtu.be/IEmAnLzrrqY
 
-"Olive Video Editing, Keyframes in 3 Minutes" (_Luca CyberJabba_)
-
+"Olive Video Editing, Keyframes in 3 Minutes" (_Luca CyberJabba_)<br>
 https://youtu.be/2ztNV7dZJTc
 
-"Olive Video Editor - Create a Photo Slideshow in Seconds"  (_Luca CyberJabba_)
-
+"Olive Video Editor - Create a Photo Slideshow in Seconds"  (_Luca CyberJabba_)<br>
 https://youtu.be/ypldwJjxYoM
 
 ***
 
-"How I Use Olive to Make the Pokemon Crystal Clear Videos" (_MustardPig_)
-
+"How I Use Olive to Make the Pokemon Crystal Clear Videos" (_MustardPig_)<br>
 https://youtu.be/HqHGA2FdL3Q

@@ -1,4 +1,6 @@
-This wiki is work in progress and information may be outdated!
+🚧 This wiki is work in progress and information may be outdated!
+
+***
 
 _Our Discord server is [Olive Video Editor](https://discordapp.com/invite/4Ae9KZn)._
 
